@@ -379,6 +379,12 @@
     },
     {
       "codexSecret": false,
+      "description": "Grant any Hound the look of Brysko’s loyal companion with this skin.",
+      "name": "Laika Hound Skin",
+      "uniqueName": "/Lotus/Types/Game/MoaPets/BryskoHoundSkin"
+    },
+    {
+      "codexSecret": false,
       "description": "Item to be infused",
       "excludeFromCodex": true,
       "name": "LotusArchwingCustomization",
@@ -538,7 +544,7 @@
     {
       "codexSecret": false,
       "description": "When they are night you are day. When they are light, you are the all-encompassing dark. A demon helm befitting a Warframe of savage duality.",
-      "name": "Equinox Clisthert Helm",
+      "name": "Equinox Clisthert Helmet",
       "uniqueName": "/Lotus/Upgrades/Skins/Anima/AnimaAltHelmetTwo"
     },
     {
@@ -1919,6 +1925,42 @@
     },
     {
       "codexSecret": false,
+      "description": "Koumei Enshoujo’s signature armor flaunts the spoils of a high roller.",
+      "name": "Fussami Arm Tassel",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourA"
+    },
+    {
+      "codexSecret": false,
+      "description": "Koumei Enshoujo’s signature armor flaunts the spoils of a high roller.",
+      "name": "Fussami Chest Pendant",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourC"
+    },
+    {
+      "codexSecret": false,
+      "description": "Koumei Enshoujo’s signature armor flaunts the spoils of a high roller.",
+      "name": "Fussami Leg Tassel",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourL"
+    },
+    {
+      "codexSecret": false,
+      "description": "Assume the aspect of a Grineer Lich with this set of Tireg plates, suited for camouflage on a desert moon or the umber Plains of Eidolon.",
+      "name": "Desert-Camo Tireg Shoulder Plates",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/KuvaLichSetA/GrnDesertTiregArmour/GrnDesertTiregArmourA"
+    },
+    {
+      "codexSecret": false,
+      "description": "Assume the aspect of a Grineer Lich with this set of Tireg plates, suited for camouflage on a desert moon or the umber Plains of Eidolon.",
+      "name": "Desert-Camo Tireg Chest Plate",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/KuvaLichSetA/GrnDesertTiregArmour/GrnDesertTiregArmourC"
+    },
+    {
+      "codexSecret": false,
+      "description": "Assume the aspect of a Grineer Lich with this set of Tireg plates, suited for camouflage on a desert moon or the umber Plains of Eidolon.",
+      "name": "Desert-Camo Tireg Leg Plates",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/KuvaLichSetA/GrnDesertTiregArmour/GrnDesertTiregArmourL"
+    },
+    {
+      "codexSecret": false,
       "description": "A Grineer chest plate forged for a reborn Kuva Lich.",
       "excludeFromCodex": true,
       "name": "Kuva Mivek Chest Plate",
@@ -2337,6 +2379,24 @@
     },
     {
       "codexSecret": false,
+      "description": "Decorate Kullervo with the laurels of a victory long denied by treachery.",
+      "name": "Kotinos Prime Pauldron",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorA"
+    },
+    {
+      "codexSecret": false,
+      "description": "Decorate Kullervo with the laurels of a victory long denied by treachery.",
+      "name": "Kotinos Prime Chest Armor",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorC"
+    },
+    {
+      "codexSecret": false,
+      "description": "Decorate Kullervo with the laurels of a victory long denied by treachery.",
+      "name": "Kotinos Prime Leg Armor",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorL"
+    },
+    {
+      "codexSecret": false,
       "description": "Command fear and respect as you safeguard what matters most, clad in this indomitable Orokin armor.",
       "name": "Nimandi Prime Shoulder Plates",
       "uniqueName": "/Lotus/Upgrades/Skins/Armor/PrimeLavosArmor/PrimeLavosArmorA"
@@ -2553,6 +2613,24 @@
     },
     {
       "codexSecret": false,
+      "description": "Lend a touch of the festive season to this traditional Railjack battle dress.",
+      "name": "Sigma Series Solstice Shoulder Plate",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/RailjackArmor/Tennobaum2026RailjackAArmor"
+    },
+    {
+      "codexSecret": false,
+      "description": "Lend a touch of the festive season to this traditional Railjack battle dress.",
+      "name": "Sigma Series Solstice Chest Plate",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/RailjackArmor/Tennobaum2026RailjackCArmor"
+    },
+    {
+      "codexSecret": false,
+      "description": "Lend a touch of the festive season to this traditional Railjack battle dress.",
+      "name": "Sigma Series Solstice Leg Plate",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/RailjackArmor/Tennobaum2026RailjackLArmor"
+    },
+    {
+      "codexSecret": false,
       "description": "Lightweight and unobtrusive. The armor of Red Veil assassins.",
       "name": "Red Veil Arm Insignia",
       "uniqueName": "/Lotus/Upgrades/Skins/Armor/RedVeilArmor/RedVeilAArmor"
@@ -2766,6 +2844,12 @@
       "description": "A unique shoulder armor for your Warframe, designed by blazingcobalt.",
       "name": "Zhivira Shoulder Armor",
       "uniqueName": "/Lotus/Upgrades/Skins/Armor/SWZhiviraShoulderArmor/SWZhiviraShoulderArmorA"
+    },
+    {
+      "codexSecret": false,
+      "description": "Prowl the rain slicked streets of Fornax with Brysko's signature shoulderpads.",
+      "name": "Rainwalker Shoulderpads",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/SentBryskoShoulderCape/SentBryskoShoulderCapeAArmor"
     },
     {
       "codexSecret": false,
@@ -3065,6 +3149,18 @@
       "excludeFromCodex": true,
       "name": "Deathmark Shoulder Armor",
       "uniqueName": "/Lotus/Upgrades/Skins/Armor/StalkerShoulderArmor/StalkerShoulderArmorA"
+    },
+    {
+      "codexSecret": false,
+      "description": "The brutish armor of a warrior race. Forego subtlety as you march to war in these reinforced pauldrons. ",
+      "name": "Sump Pauldrons",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/SumpDaxBruteArmour/SumpDaxBruteArmourA"
+    },
+    {
+      "codexSecret": false,
+      "description": "A practical and versatile syandana used to protect from the sun and sand of Perita’s harsh deserts. ",
+      "name": "Sump Shawl Syandana",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/SumpDaxSet/SumpDaxShawlArmourC"
     },
     {
       "codexSecret": false,
@@ -3813,6 +3909,20 @@
     },
     {
       "codexSecret": false,
+      "description": "Default armor for the Kullervo Prime Warframe.",
+      "excludeFromCodex": true,
+      "name": "Kullervo Prime Armor",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/KullervoPrimeArmArmor"
+    },
+    {
+      "codexSecret": false,
+      "description": "Combine Kullervo Prime’s default pauldrons with the Kotinos Prime Pauldrons for the ultimate in gladiatorial glory.",
+      "excludeFromCodex": true,
+      "name": "Kullervo Prime Combined Armor",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/KullervoPrimeShoulderWristArmor"
+    },
+    {
+      "codexSecret": false,
       "description": "Default armor set for the Lavos Warframe.",
       "name": "Lavos Shoulder Guard",
       "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/LavosArmArmor"
@@ -3919,9 +4029,37 @@
     },
     {
       "codexSecret": false,
+      "description": "A unique armor for the Voruna Warframe, designed by Goosmo.",
+      "excludeFromCodex": true,
+      "name": "Voruna Niou Armor",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWShinwaVorunaArmArmor"
+    },
+    {
+      "codexSecret": false,
+      "description": "Auxiliary accessory for the Voruna Niou skin, designed by Goosmo.",
+      "excludeFromCodex": true,
+      "name": "Voruna Niou Leg Armor",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWShinwasVorunaLegAux"
+    },
+    {
+      "codexSecret": false,
       "description": "A unique armor for the Banshee Warframe, designed by prosetisen.",
       "name": "Banshee Sonority Armor",
       "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWSonorityArmLeftArmor"
+    },
+    {
+      "codexSecret": false,
+      "description": "Auxiliary accessory for the Voruna Demionna skin, designed by kakarrot2812.",
+      "excludeFromCodex": true,
+      "name": "Voruna Demionna Leg Armor",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWVorunaDemionnaLegAux"
+    },
+    {
+      "codexSecret": false,
+      "description": "Auxiliary accessory for the Voruna Kuvael Drahkaanis skin, designed by Erneix.",
+      "excludeFromCodex": true,
+      "name": "Voruna Kuvael Drahkaanis Leg Armor",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWVorunaKuvaelLegAux"
     },
     {
       "codexSecret": false,
@@ -3962,9 +4100,30 @@
     },
     {
       "codexSecret": false,
+      "description": "Auxiliary accessory for the Voruna Medeina Skin.",
+      "excludeFromCodex": true,
+      "name": "Voruna Medeina Leg Armor",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaDeluxeLegAux"
+    },
+    {
+      "codexSecret": false,
       "description": "Default armor set for the Voruna Prime Warframe.",
       "name": "Voruna Prime Armor",
       "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaPrimeArmArmor"
+    },
+    {
+      "codexSecret": false,
+      "description": "Auxiliary accessory for Voruna Prime.",
+      "excludeFromCodex": true,
+      "name": "Voruna Prime Leg Armor",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaPrimeLegAux"
+    },
+    {
+      "codexSecret": false,
+      "description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
+      "excludeFromCodex": true,
+      "name": "Voruna Voidshell Leg Armor",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaVoidshellLegAux"
     },
     {
       "codexSecret": false,
@@ -3972,6 +4131,13 @@
       "excludeFromCodex": true,
       "name": "Voruna Armor",
       "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/WerewolfArmArmor"
+    },
+    {
+      "codexSecret": false,
+      "description": "Auxiliary accessory for Voruna.",
+      "excludeFromCodex": true,
+      "name": "Voruna Leg Armor",
+      "uniqueName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/WerewolfLegAux"
     },
     {
       "codexSecret": false,
@@ -4704,6 +4870,52 @@
     },
     {
       "codexSecret": false,
+      "description": "The Agile Animation Set for Brysko.",
+      "excludeFromCodex": true,
+      "name": "Brysko Agile Animation Set",
+      "uniqueName": "/Lotus/Upgrades/Skins/Brysko/BryskoAgileAnims"
+    },
+    {
+      "codexSecret": false,
+      "description": "In the dark alleys of Fornax, Brysko’s alternate helmet casts a notorious silhouette.",
+      "name": "Brysko Quarryhunter Helmet",
+      "uniqueName": "/Lotus/Upgrades/Skins/Brysko/BryskoAltHelmet"
+    },
+    {
+      "codexSecret": false,
+      "description": "Brysko Chimera's signature helmet.",
+      "name": "Brysko Chimera Helmet",
+      "uniqueName": "/Lotus/Upgrades/Skins/Brysko/BryskoChimeraHelmet"
+    },
+    {
+      "codexSecret": false,
+      "description": "Albrecht Entrati's sentient hybrid Warframe Brysko has a lot on his mind. Grant the Tau-weary detective an inner-voice of his own with this Chimera Skin.",
+      "name": "Brysko Chimera Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/Brysko/BryskoChimeraSkin"
+    },
+    {
+      "codexSecret": false,
+      "description": "The standard issue helmet for the Brysko Warframe.",
+      "excludeFromCodex": true,
+      "name": "Brysko Helmet",
+      "uniqueName": "/Lotus/Upgrades/Skins/Brysko/BryskoHelmet"
+    },
+    {
+      "codexSecret": false,
+      "description": "The Noble Animation Set for Brysko.",
+      "excludeFromCodex": true,
+      "name": "Brysko Noble Animation Set",
+      "uniqueName": "/Lotus/Upgrades/Skins/Brysko/BryskoNobleAnims"
+    },
+    {
+      "codexSecret": false,
+      "description": "The standard issue skin for the Brysko Warframe.",
+      "excludeFromCodex": true,
+      "name": "Brysko Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/Brysko/BryskoSkin"
+    },
+    {
+      "codexSecret": false,
       "description": "This covert rifle skin is bestowed upon new initiates into the Scoria order as proof they have completed their training.",
       "name": "Bladeswarm Braton Skin",
       "uniqueName": "/Lotus/Upgrades/Skins/CaliberChicks/AshGeminiCaliberChicksRifleSkin"
@@ -5230,6 +5442,12 @@
       "excludeFromCodex": true,
       "name": "Lunar Renewal Snake Emblem",
       "uniqueName": "/Lotus/Upgrades/Skins/Clan/CNY2025SnakeEmblem"
+    },
+    {
+      "codexSecret": true,
+      "description": "This emblem of the Ram promotes a peaceful and prosperous Lunar Renewal.",
+      "name": "Lunar Renewal Ram Emblem",
+      "uniqueName": "/Lotus/Upgrades/Skins/Clan/CNY2027RamEmblem"
     },
     {
       "codexSecret": false,
@@ -5760,6 +5978,12 @@
       "description": "An insignia awarded to the Tenno who proved themselves during Survival event.",
       "name": "Survival Emblem",
       "uniqueName": "/Lotus/Upgrades/Skins/Clan/SurvivalEventBadgeItem"
+    },
+    {
+      "codexSecret": false,
+      "description": "An emblem awarded to those who have weathered the storms of Tau.",
+      "name": "Tau Emblem",
+      "uniqueName": "/Lotus/Upgrades/Skins/Clan/TauEmblemItem"
     },
     {
       "codexSecret": false,
@@ -6388,6 +6612,12 @@
     },
     {
       "codexSecret": false,
+      "description": "A unique signa for your Warframe, designed by Vendrid.",
+      "name": "Cykronox Signa",
+      "uniqueName": "/Lotus/Upgrades/Skins/Crowns/SWCykronoxCrown"
+    },
+    {
+      "codexSecret": false,
       "description": "A unique signa for your Warframe, designed by malaya, Jadie, & Awk'Q-Luz.",
       "name": "Gothica Signa",
       "uniqueName": "/Lotus/Upgrades/Skins/Crowns/SWGothicaSignaCrown"
@@ -6418,6 +6648,18 @@
     },
     {
       "codexSecret": false,
+      "description": "Conquer the sands with this fearsome Signa. ",
+      "name": "Sump Signa",
+      "uniqueName": "/Lotus/Upgrades/Skins/Crowns/SumpDaxCrown"
+    },
+    {
+      "codexSecret": false,
+      "description": "The brutal horns of a mad warlord top this battle-tested Signa.",
+      "name": "Kigah Signa",
+      "uniqueName": "/Lotus/Upgrades/Skins/Crowns/SumpKigahCrown"
+    },
+    {
+      "codexSecret": false,
       "description": "Embody the energy of the stars with Temple’s signature Signa.",
       "name": "Stardust Signa",
       "uniqueName": "/Lotus/Upgrades/Skins/Crowns/TnTempleSignaCrown"
@@ -6427,6 +6669,12 @@
       "description": "Crown yourself with the majesty of the storm.",
       "name": "Tomoe Signa",
       "uniqueName": "/Lotus/Upgrades/Skins/Crowns/VoltDeluxeRaijinCrown"
+    },
+    {
+      "codexSecret": false,
+      "description": "A merry signa invites tokens of celebratory affection.",
+      "name": "Mistelsprigg Signa",
+      "uniqueName": "/Lotus/Upgrades/Skins/Crowns/XmasMistletoeSignaCrown"
     },
     {
       "codexSecret": false,
@@ -6544,6 +6792,54 @@
       "description": "A staff skin that replicates the weapon carried by Dax Capsarii into battle as a symbol of hope for victory.",
       "name": "Tau Dax Staff Skin",
       "uniqueName": "/Lotus/Upgrades/Skins/Dax/DaxMageStaffSkin"
+    },
+    {
+      "codexSecret": false,
+      "description": "The Dazannah favor reliable weaponry that will not jam or break in the conditions of a Peritan desert. They also like when the weapons are huge and loud. ",
+      "name": "Dazannah Archgun Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/Dax/SumpDaxArchgunSkin"
+    },
+    {
+      "codexSecret": false,
+      "description": "Let fly and leave your enemies in the sand with this Peritan style skin.",
+      "name": "Dazannah Bow Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/Dax/SumpDaxBowSkin"
+    },
+    {
+      "codexSecret": false,
+      "description": "Forego subtlety and give in to your inner barbarian with this Peritan Anarch themed skin.",
+      "name": "Dazannah Hammer Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/Dax/SumpDaxHammerSkin"
+    },
+    {
+      "codexSecret": false,
+      "description": "Those who underestimate Dazannah swordsmen as simple barbarians seldom live to make that mistake twice. Show off your barbaric side with this nikana skin.",
+      "name": "Dazannah Nikana Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/Dax/SumpDaxKatanaSkin"
+    },
+    {
+      "codexSecret": false,
+      "description": "Despite the Dazannah’s barbaric evolution, this Kunai skin reveals they still retain elements of their Dax heritage.",
+      "name": "Dazannah Kunai Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/Dax/SumpDaxKunaiSkin"
+    },
+    {
+      "codexSecret": false,
+      "description": "Recreate the look of a Peritan desert raider with this barbaric rifle skin.",
+      "name": "Dazannah Lever Rifle Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/Dax/SumpDaxLeverRifleSkin"
+    },
+    {
+      "codexSecret": false,
+      "description": "Wield forbidden Peritan power with this anarchic staff skin.",
+      "name": "Dazannah Staff Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/Dax/SumpDaxMageStaffSkin"
+    },
+    {
+      "codexSecret": false,
+      "description": "Capture the look of the Peritan Anarch twist on a traditional Dax Glaive. ",
+      "name": "Dazannah Glaive Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/Dax/SumpDaxTeshinGlaiveSkin"
     },
     {
       "codexSecret": true,
@@ -6886,6 +7182,12 @@
       "excludeFromCodex": true,
       "name": "Ivara Skathi Artemis Bow Skin",
       "uniqueName": "/Lotus/Upgrades/Skins/Deluxe/IvaraDeluxeBowSkin"
+    },
+    {
+      "codexSecret": false,
+      "description": "Never be without a weapon. Koumei Enshoujo’s signature polearm skin is a firm reminder to opponents to keep eyes on their own cards.",
+      "name": "Narissen Polearm Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/Deluxe/KoumeiDeluxeNaginata"
     },
     {
       "codexSecret": false,
@@ -7464,6 +7766,12 @@
     },
     {
       "codexSecret": false,
+      "description": "Honor the Old Ways as you fight to defend the World Seeder with this ephemera’s energy flowing through you.",
+      "name": "World Seeder Ephemera",
+      "uniqueName": "/Lotus/Upgrades/Skins/Effects/CGlaiveDaxDroneEphemera"
+    },
+    {
+      "codexSecret": false,
       "description": "Carry the spirits of the Otherworld with you.",
       "name": "Heurodis Ephemera",
       "uniqueName": "/Lotus/Upgrades/Skins/Effects/CalibanDeluxeEphemera"
@@ -7789,6 +8097,12 @@
       "description": "Flourish out of the muddiness of war.",
       "name": "Purified Bloom Ephemera",
       "uniqueName": "/Lotus/Upgrades/Skins/Effects/LunarEphemera"
+    },
+    {
+      "codexSecret": false,
+      "description": "Leave lush foliage in your wake with this fertile Ephemera.",
+      "name": "Verdant Ephemera",
+      "uniqueName": "/Lotus/Upgrades/Skins/Effects/LushEphemera"
     },
     {
       "codexSecret": false,
@@ -10962,6 +11276,30 @@
     },
     {
       "codexSecret": false,
+      "description": "Kaithe armor in the Peritan style. Protect your steed from blowing sand while riding down your enemies. ",
+      "name": "Dazannah Chamfron",
+      "uniqueName": "/Lotus/Upgrades/Skins/Horse/SumpDaxHorseHelmet"
+    },
+    {
+      "codexSecret": false,
+      "description": "Peritan-style saddle with curving fenders and an armored double-canticle. Made for war, not comfort. ",
+      "name": "Dazannah Saddle",
+      "uniqueName": "/Lotus/Upgrades/Skins/Horse/SumpDaxHorseSaddle"
+    },
+    {
+      "codexSecret": false,
+      "description": "The flashing tail of a trusty desert steed.",
+      "name": "Dazannah Tail",
+      "uniqueName": "/Lotus/Upgrades/Skins/Horse/SumpDaxHorseTail"
+    },
+    {
+      "codexSecret": false,
+      "description": "Sump beasts of war that are bred for strength, stamina, and aggression.",
+      "name": "Sump Kaithe Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/Horse/SumpOrokinHorseBodySkin"
+    },
+    {
+      "codexSecret": false,
       "description": "Scrawl art designed by the Ventkids to customize your K-Drive.",
       "excludeFromCodex": true,
       "name": "LET'S GO",
@@ -12137,6 +12475,24 @@
       "description": "Gaze upon the Weaver Star.",
       "name": "Koumei Orihime Helmet",
       "uniqueName": "/Lotus/Upgrades/Skins/Koumei/KoumeiAltHelmet"
+    },
+    {
+      "codexSecret": false,
+      "description": "Koumei Enshoujo's signature embellishments.",
+      "name": "Koumei Enshoujo Fringes",
+      "uniqueName": "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeAux"
+    },
+    {
+      "codexSecret": false,
+      "description": "Koumei Enshoujo's signature helmet.",
+      "name": "Koumei Enshoujo Helmet",
+      "uniqueName": "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeHelmet"
+    },
+    {
+      "codexSecret": false,
+      "description": "Dance with chaos and pluck the strings of fortune. Koumei Enshoujo navigates the vagaries of fate with impeccable flair.",
+      "name": "Koumei Enshoujo Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeSkin"
     },
     {
       "codexSecret": false,
@@ -13784,7 +14140,7 @@
     {
       "codexSecret": false,
       "description": "This Necramech helmet is derived from models that fought amongst dying stars.",
-      "name": "Eschatos Necramech Helmet",
+      "name": "Eskhatos Necramech Helmet",
       "uniqueName": "/Lotus/Upgrades/Skins/Necramech/EvilBaroNecramechHelmet"
     },
     {
@@ -14485,6 +14841,12 @@
       "excludeFromCodex": true,
       "name": "Nokko Skin",
       "uniqueName": "/Lotus/Upgrades/Skins/Nokko/NokkoSkin"
+    },
+    {
+      "codexSecret": false,
+      "description": "A helmet for the Nokko Warframe, designed by edwino22.",
+      "name": "Nokko Mycosec Helmet",
+      "uniqueName": "/Lotus/Upgrades/Skins/Nokko/SWNokkoMycosecHelmet"
     },
     {
       "codexSecret": false,
@@ -16548,6 +16910,12 @@
       "excludeFromCodex": true,
       "name": "Bob Bluntcut",
       "uniqueName": "/Lotus/Upgrades/Skins/Operator/Hair/NewHairB"
+    },
+    {
+      "codexSecret": false,
+      "description": "A distinct hair style.",
+      "name": "Forelock Kaithetails",
+      "uniqueName": "/Lotus/Upgrades/Skins/Operator/Hair/RaverHairA"
     },
     {
       "codexSecret": false,
@@ -18686,6 +19054,13 @@
     },
     {
       "codexSecret": false,
+      "description": "Although he rejects most trappings of Dazannah warriors, Catulast’s sylket is adorned with symbols of his proud family.",
+      "excludeFromCodex": true,
+      "name": "Catulast Drifter Sylket",
+      "uniqueName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtAdultOperatorCatulast"
+    },
+    {
+      "codexSecret": false,
       "description": "A suit for the Drifter embodying the ultimate in Orokin style and luxury.",
       "excludeFromCodex": true,
       "name": "Grand Carnus Regalia",
@@ -18804,6 +19179,12 @@
       "description": "Venture boldly forth, clad in the auspices of one who shows courage in the face of death.",
       "name": "Operator Escuchon Apparel",
       "uniqueName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtOperatorCalDeluxe"
+    },
+    {
+      "codexSecret": false,
+      "description": "Although he rejects most trappings of Dazannah warriors, Catulast’s sylket is adorned with symbols of his proud family.",
+      "name": "Catulast Operator Sylket",
+      "uniqueName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtOperatorCatulast"
     },
     {
       "codexSecret": false,
@@ -20097,6 +20478,26 @@
     },
     {
       "codexSecret": false,
+      "description": "Kullervo Prime's signature adornment.",
+      "excludeFromCodex": true,
+      "name": "Kullervo Prime Baneful Blades",
+      "uniqueName": "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeBodyBlades"
+    },
+    {
+      "codexSecret": false,
+      "description": "The standard issue helmet for the Kullervo Prime Warframe.",
+      "name": "Kullervo Prime Helmet",
+      "uniqueName": "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeHelmet"
+    },
+    {
+      "codexSecret": false,
+      "description": "The standard issue skin for the Kullervo Prime Warframe.",
+      "excludeFromCodex": true,
+      "name": "Kullervo Prime Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeSkin"
+    },
+    {
+      "codexSecret": false,
       "description": "Give your Heavy Blade the look of Kullervo's legendary sword.",
       "name": "Vaenn Heavy Blade Skin",
       "uniqueName": "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoTwoHandedSwordSkin"
@@ -20628,6 +21029,18 @@
       "description": "A morbidly festive skin for the Gammacor.",
       "name": "Gammacor Day of the Dead Skin II",
       "uniqueName": "/Lotus/Upgrades/Skins/Promo/Seasonal/Halloween2023SOULGammacorSkin"
+    },
+    {
+      "codexSecret": false,
+      "description": "This icy skin for the Kompressa perfectly suits a dancing stream of water globules.",
+      "name": "Kompressa Solstice Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/Promo/Seasonal/Tennobaum2026KompressaSkin"
+    },
+    {
+      "codexSecret": false,
+      "description": "Strike down your foes in festive style with this icy look for the Thornbak.",
+      "name": "Thornbak Solstice Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/Promo/Seasonal/Tennobaum2026ThornbakSkin"
     },
     {
       "codexSecret": false,
@@ -22364,6 +22777,18 @@
     },
     {
       "codexSecret": false,
+      "description": "A syandana that hangs proudly from the shoulders of those who protect the Old Ways. ",
+      "name": "Cleaving Glaive Square Syandana",
+      "uniqueName": "/Lotus/Upgrades/Skins/Scarves/CGlaiveDaxSquareCape"
+    },
+    {
+      "codexSecret": false,
+      "description": "The traditional syandana of those who still honor the Old Ways. ",
+      "name": "Cleaving Glaive Two Tails Syandana",
+      "uniqueName": "/Lotus/Upgrades/Skins/Scarves/CGlaiveDaxTwoTailsCape"
+    },
+    {
+      "codexSecret": false,
       "description": "Take command with this imposing cloak.",
       "name": "Centuria Syandana",
       "uniqueName": "/Lotus/Upgrades/Skins/Scarves/CenturionCape"
@@ -22764,9 +23189,21 @@
     },
     {
       "codexSecret": false,
+      "description": "In vogue and in charge. Koumei Enshoujo’s signature syandana makes a sweeping statement, whether on the floor of the Lastbloom Lounge or on the battlefield.",
+      "name": "Malabou Syandana",
+      "uniqueName": "/Lotus/Upgrades/Skins/Scarves/KoumeiDeluxeSyandana"
+    },
+    {
+      "codexSecret": false,
       "description": "Once chains of binding guilt, now twisted into a defiant ornament. The signature Syandana of Kullervo Apostate.",
       "name": "Culpa Syandana",
       "uniqueName": "/Lotus/Upgrades/Skins/Scarves/KulervoDeluxeSyandana"
+    },
+    {
+      "codexSecret": false,
+      "description": "The heavy weight of Kullervo Prime's signature syandana is a constant reminder of the price of atonement.",
+      "name": "Laenta Prime Syandana",
+      "uniqueName": "/Lotus/Upgrades/Skins/Scarves/KullervoPrimeSyandana"
     },
     {
       "codexSecret": true,
@@ -23535,6 +23972,12 @@
     },
     {
       "codexSecret": false,
+      "description": "A uinque syandana for your Warframe, designed by Goosmo",
+      "name": "Niou Syandana",
+      "uniqueName": "/Lotus/Upgrades/Skins/Scarves/SWShinwaSyandana"
+    },
+    {
+      "codexSecret": false,
       "description": "A syandana for your Warframe, designed by BeastBuster.",
       "name": "Shiroku Syandana",
       "uniqueName": "/Lotus/Upgrades/Skins/Scarves/SWShirokuSyandana"
@@ -23637,6 +24080,12 @@
     },
     {
       "codexSecret": false,
+      "description": "Prowl the rain slicked streets of Fornax with this Brysko's signature syandana.",
+      "name": "Rainwalker Syandana",
+      "uniqueName": "/Lotus/Upgrades/Skins/Scarves/SentBryskoShoulderCape"
+    },
+    {
+      "codexSecret": false,
       "description": "A Sentient spinal symbiote that functions as Caliban’s signature Syandana.",
       "name": "Neurovyre Syandana",
       "uniqueName": "/Lotus/Upgrades/Skins/Scarves/SentSyandanaB"
@@ -23725,6 +24174,12 @@
       "description": "A Maggor Syandana that has been adorned with a sizzling design.",
       "name": "Maggor Towsun Syandana",
       "uniqueName": "/Lotus/Upgrades/Skins/Scarves/SummerSolsticeMaggorCape"
+    },
+    {
+      "codexSecret": false,
+      "description": "The ceremonial warfans that flank this syandana are a warning to enemy Dazannah: no prisoners shall be taken in this battle.",
+      "name": "Sump Warbanner Syandana",
+      "uniqueName": "/Lotus/Upgrades/Skins/Scarves/SumpDaxDoubleWarbanner"
     },
     {
       "codexSecret": false,
@@ -25048,6 +25503,41 @@
       "description": "The Sprite skin customization for the Shade Sentinel.",
       "name": "Sprite Shade",
       "uniqueName": "/Lotus/Upgrades/Skins/Sentinels/SpriteShadeSkin"
+    },
+    {
+      "codexSecret": false,
+      "description": "A sigil representing prestige gained with the Fornax Alliance.",
+      "excludeFromCodex": true,
+      "name": "Blockbuster Sigil",
+      "uniqueName": "/Lotus/Upgrades/Skins/Sigils/Syndicate/TauFornax/TauFornaxRankFive"
+    },
+    {
+      "codexSecret": false,
+      "description": "A sigil representing prestige gained with the Fornax Alliance.",
+      "excludeFromCodex": true,
+      "name": "Celebrity Sigil",
+      "uniqueName": "/Lotus/Upgrades/Skins/Sigils/Syndicate/TauFornax/TauFornaxRankFour"
+    },
+    {
+      "codexSecret": false,
+      "description": "A sigil representing prestige gained with the Fornax Alliance.",
+      "excludeFromCodex": true,
+      "name": "Curiosity Sigil",
+      "uniqueName": "/Lotus/Upgrades/Skins/Sigils/Syndicate/TauFornax/TauFornaxRankOne"
+    },
+    {
+      "codexSecret": false,
+      "description": "A sigil representing prestige gained with the Fornax Alliance.",
+      "excludeFromCodex": true,
+      "name": "Headliner Sigil",
+      "uniqueName": "/Lotus/Upgrades/Skins/Sigils/Syndicate/TauFornax/TauFornaxRankThree"
+    },
+    {
+      "codexSecret": false,
+      "description": "A sigil representing prestige gained with the Fornax Alliance.",
+      "excludeFromCodex": true,
+      "name": "Feature Sigil",
+      "uniqueName": "/Lotus/Upgrades/Skins/Sigils/Syndicate/TauFornax/TauFornaxRankTwo"
     },
     {
       "codexSecret": false,
@@ -27018,6 +27508,12 @@
       "uniqueName": "/Lotus/Upgrades/Skins/Sigils/WeGameNewYearRabbitSigil"
     },
     {
+      "codexSecret": true,
+      "description": "Celebrate the Lunar Renewal by charging headfirst into the new year like the Ram.",
+      "name": "Lunar Renewal Ram Sigil",
+      "uniqueName": "/Lotus/Upgrades/Skins/Sigils/WeGameNewYearRamSigil"
+    },
+    {
       "codexSecret": false,
       "description": "Transform in the coming year with the intuition of the elegant snake.",
       "excludeFromCodex": true,
@@ -27524,6 +28020,12 @@
       "description": "A unique hammer skin, designed by Vhynnz.",
       "name": "Maulleus Hammer Skin",
       "uniqueName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/Hammer/SWMaulleusHammerSkin"
+    },
+    {
+      "codexSecret": false,
+      "description": "A unique heavy blade skin, designed by mizi.",
+      "name": "Heavy Blade Ignakk Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/HeavyWeapon/SWIgnakkHeavyBladeSkin"
     },
     {
       "codexSecret": false,
@@ -28264,7 +28766,7 @@
     {
       "codexSecret": false,
       "description": "Hombask's material structures are imbued with the Zariman spirit of discovery and innovation.\r\n\r\nMaterial structures are exclusive to Voidshell skins.",
-      "name": "Eris Surface",
+      "name": "Eris Mortem Surface",
       "uniqueName": "/Lotus/Upgrades/Skins/TextureOverrides/LeatherPackMap"
     },
     {
@@ -29603,6 +30105,18 @@
     },
     {
       "codexSecret": false,
+      "description": "A unique helmet for the Voruna Warframe, designed by Goosmo.",
+      "name": "Voruna Niou Helmet",
+      "uniqueName": "/Lotus/Upgrades/Skins/Werewolf/SWShinwaVorunaHelmet"
+    },
+    {
+      "codexSecret": false,
+      "description": "A unique skin for the Voruna Warframe, designed by Goosmo.",
+      "name": "Voruna Niou Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/Werewolf/SWShinwaVorunaSkin"
+    },
+    {
+      "codexSecret": false,
       "description": "A unique helmet for the Voruna Warframe, designed by Erneix.",
       "name": "Voruna Kuvael Drahkaanis Helmet",
       "uniqueName": "/Lotus/Upgrades/Skins/Werewolf/SWVorunaKuvaelDrahkaanisHelmet"
@@ -29754,6 +30268,18 @@
       "description": "A festive skin for the Tatsu.",
       "name": "Tatsu Solstice Skin",
       "uniqueName": "/Lotus/Upgrades/Skins/WinterSolstice/SolsticeTatsuSkin"
+    },
+    {
+      "codexSecret": false,
+      "description": "Given in recognition of the Tenno awaking from cryo stasis, an icy skin suits this festive syandana.",
+      "name": "Dex Nouchali Solstice Syandana",
+      "uniqueName": "/Lotus/Upgrades/Skins/WinterSolstice/Tennobaum2026DexNouchali"
+    },
+    {
+      "codexSecret": false,
+      "description": "Wrap the standard-issue Tenno fist weapon in an icy, festive skin.",
+      "name": "Furax Solstice Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/WinterSolstice/Tennobaum2026Furax"
     },
     {
       "codexSecret": false,

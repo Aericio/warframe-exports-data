@@ -7000,6 +7000,15 @@
         "Teleport to a target within 30m on using a Heavy Attack."
       ],
       "uniqueName": "/Lotus/Upgrades/Mods/Sets/Amar/AmarSetMod"
+    },
+    {
+      "buffSet": true,
+      "numUpgradesInSet": 2,
+      "stats": [
+        "Enhance mods in this set.",
+        "Enhance mods in this set."
+      ],
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Alliance/AllianceSetMod"
     }
   ],
   "ExportUpgrades": [
@@ -9263,6 +9272,49 @@
       "uniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarParryMeleeMod"
     },
     {
+      "baseDrain": 2,
+      "codexSecret": false,
+      "compatName": "WARFRAME",
+      "fusionLimit": 5,
+      "levelStats": [
+        {
+          "stats": [
+            "+75 Armor and +5 Health Regen for 5s after parkour move"
+          ]
+        },
+        {
+          "stats": [
+            "+150 Armor and +10 Health Regen for 5s after parkour move"
+          ]
+        },
+        {
+          "stats": [
+            "+225 Armor and +15 Health Regen for 5s after parkour move"
+          ]
+        },
+        {
+          "stats": [
+            "+300 Armor and +20 Health Regen for 5s after parkour move"
+          ]
+        },
+        {
+          "stats": [
+            "+375 Armor and +25 Health Regen for 5s after parkour move"
+          ]
+        },
+        {
+          "stats": [
+            "+450 Armor and +30 Health Regen for 5s after parkour move"
+          ]
+        }
+      ],
+      "name": "Evasive Recovery",
+      "polarity": "AP_DEFENSE",
+      "rarity": "UNCOMMON",
+      "type": "WARFRAME",
+      "uniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarParkourArmorRegenMod"
+    },
+    {
       "baseDrain": 6,
       "codexSecret": false,
       "compatName": "WARFRAME",
@@ -9546,6 +9598,85 @@
       "rarity": "RARE",
       "type": "WARFRAME",
       "uniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarHolsterDamageMod"
+    },
+    {
+      "baseDrain": 2,
+      "codexSecret": false,
+      "compatName": "WARFRAME",
+      "fusionLimit": 10,
+      "levelStats": [
+        {
+          "stats": [
+            "+7% Health",
+            "+2.3 Health Regen/s"
+          ]
+        },
+        {
+          "stats": [
+            "+14% Health",
+            "+4.5 Health Regen/s"
+          ]
+        },
+        {
+          "stats": [
+            "+20% Health",
+            "+6.8 Health Regen/s"
+          ]
+        },
+        {
+          "stats": [
+            "+27% Health",
+            "+9.1 Health Regen/s"
+          ]
+        },
+        {
+          "stats": [
+            "+34% Health",
+            "+11.4 Health Regen/s"
+          ]
+        },
+        {
+          "stats": [
+            "+41% Health",
+            "+13.6 Health Regen/s"
+          ]
+        },
+        {
+          "stats": [
+            "+48% Health",
+            "+15.9 Health Regen/s"
+          ]
+        },
+        {
+          "stats": [
+            "+54% Health",
+            "+18.2 Health Regen/s"
+          ]
+        },
+        {
+          "stats": [
+            "+61% Health",
+            "+20.4 Health Regen/s"
+          ]
+        },
+        {
+          "stats": [
+            "+68% Health",
+            "+22.7 Health Regen/s"
+          ]
+        },
+        {
+          "stats": [
+            "+75% Health",
+            "+25 Health Regen/s"
+          ]
+        }
+      ],
+      "name": "Regenerating Vitality",
+      "polarity": "AP_DEFENSE",
+      "rarity": "UNCOMMON",
+      "type": "WARFRAME",
+      "uniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarHealthRegenMaxMod"
     },
     {
       "baseDrain": 2,
@@ -12953,6 +13084,72 @@
       "baseDrain": 6,
       "codexSecret": false,
       "compatName": "Shotgun",
+      "fusionLimit": 3,
+      "levelStats": [
+        {
+          "stats": [
+            "Weak Point hits apply Void Status effect with a duration of 0.5 sec."
+          ]
+        },
+        {
+          "stats": [
+            "Weak Point hits apply Void Status effect with a duration of 1 sec."
+          ]
+        },
+        {
+          "stats": [
+            "Weak Point hits apply Void Status effect with a duration of 1.5 sec."
+          ]
+        },
+        {
+          "stats": [
+            "Weak Point hits apply Void Status effect with a duration of 2 sec."
+          ]
+        }
+      ],
+      "name": "Point Attraction",
+      "polarity": "AP_TACTIC",
+      "rarity": "RARE",
+      "type": "PRIMARY",
+      "uniqueName": "/Lotus/Upgrades/Mods/Shotgun/WeaponWeakpointVoidStatusShotgunMod"
+    },
+    {
+      "baseDrain": 6,
+      "codexSecret": false,
+      "compatName": "Shotgun",
+      "fusionLimit": 3,
+      "levelStats": [
+        {
+          "stats": [
+            "+150% Weakpoint Damage to enemies open to Mercy Kills"
+          ]
+        },
+        {
+          "stats": [
+            "+200% Weakpoint Damage to enemies open to Mercy Kills"
+          ]
+        },
+        {
+          "stats": [
+            "+250% Weakpoint Damage to enemies open to Mercy Kills"
+          ]
+        },
+        {
+          "stats": [
+            "+300% Weakpoint Damage to enemies open to Mercy Kills"
+          ]
+        }
+      ],
+      "name": "Death Sender",
+      "polarity": "AP_TACTIC",
+      "rarity": "RARE",
+      "type": "PRIMARY",
+      "uniqueName": "/Lotus/Upgrades/Mods/Shotgun/WeaponWeakpointMercyKillShotgunMod"
+    },
+    {
+      "baseDrain": 6,
+      "codexSecret": false,
+      "compatName": "Shotgun",
       "fusionLimit": 5,
       "levelStats": [
         {
@@ -12991,6 +13188,49 @@
       "rarity": "UNCOMMON",
       "type": "PRIMARY",
       "uniqueName": "/Lotus/Upgrades/Mods/Shotgun/WeaponToxinDamageMod"
+    },
+    {
+      "baseDrain": 6,
+      "codexSecret": false,
+      "compatName": "Shotgun",
+      "fusionLimit": 5,
+      "levelStats": [
+        {
+          "stats": [
+            "+15% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+30% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+45% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+60% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+75% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+90% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        }
+      ],
+      "name": "Sensate Shell",
+      "polarity": "AP_TACTIC",
+      "rarity": "UNCOMMON",
+      "type": "PRIMARY",
+      "uniqueName": "/Lotus/Upgrades/Mods/Shotgun/WeaponTauDamageMod"
     },
     {
       "baseDrain": 4,
@@ -13122,22 +13362,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_SLASH_COLOR>Slash"
+            "+25% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
-            "+30% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_SLASH_COLOR>Slash"
+            "+50% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
@@ -13147,7 +13377,17 @@
         },
         {
           "stats": [
-            "+90% <DT_SLASH_COLOR>Slash"
+            "+100% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+125% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+150% <DT_SLASH_COLOR>Slash"
           ]
         }
       ],
@@ -13156,6 +13396,55 @@
       "rarity": "COMMON",
       "type": "PRIMARY",
       "uniqueName": "/Lotus/Upgrades/Mods/Shotgun/WeaponSlashDamageMod"
+    },
+    {
+      "baseDrain": 6,
+      "codexSecret": false,
+      "compatName": "Shotgun",
+      "fusionLimit": 5,
+      "levelStats": [
+        {
+          "stats": [
+            "+30% Weak Point Damage",
+            "+10% <DT_POISON_COLOR>Toxin"
+          ]
+        },
+        {
+          "stats": [
+            "+60% Weak Point Damage",
+            "+20% <DT_POISON_COLOR>Toxin"
+          ]
+        },
+        {
+          "stats": [
+            "+90% Weak Point Damage",
+            "+30% <DT_POISON_COLOR>Toxin"
+          ]
+        },
+        {
+          "stats": [
+            "+120% Weak Point Damage",
+            "+40% <DT_POISON_COLOR>Toxin"
+          ]
+        },
+        {
+          "stats": [
+            "+150% Weak Point Damage",
+            "+50% <DT_POISON_COLOR>Toxin"
+          ]
+        },
+        {
+          "stats": [
+            "+180% Weak Point Damage",
+            "+60% <DT_POISON_COLOR>Toxin"
+          ]
+        }
+      ],
+      "name": "Overkill",
+      "polarity": "AP_TACTIC",
+      "rarity": "RARE",
+      "type": "PRIMARY",
+      "uniqueName": "/Lotus/Upgrades/Mods/Shotgun/WeaponShotgunWeakpointDamageMod"
     },
     {
       "baseDrain": 4,
@@ -13744,22 +14033,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_IMPACT_COLOR>Impact"
+            "+25% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
           "stats": [
-            "+30% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_IMPACT_COLOR>Impact"
+            "+50% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
@@ -13769,7 +14048,17 @@
         },
         {
           "stats": [
-            "+90% <DT_IMPACT_COLOR>Impact"
+            "+100% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+125% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+150% <DT_IMPACT_COLOR>Impact"
           ]
         }
       ],
@@ -14038,32 +14327,38 @@
       "levelStats": [
         {
           "stats": [
-            "+20% <DT_SLASH_COLOR>Slash"
+            "+30% <DT_SLASH_COLOR>Slash",
+            "+7.5% Status Duration"
           ]
         },
         {
           "stats": [
-            "+40% <DT_SLASH_COLOR>Slash"
+            "+60% <DT_SLASH_COLOR>Slash",
+            "+15% Status Duration"
           ]
         },
         {
           "stats": [
-            "+60% <DT_SLASH_COLOR>Slash"
+            "+90% <DT_SLASH_COLOR>Slash",
+            "+22.5% Status Duration"
           ]
         },
         {
           "stats": [
-            "+80% <DT_SLASH_COLOR>Slash"
+            "+120% <DT_SLASH_COLOR>Slash",
+            "+30% Status Duration"
           ]
         },
         {
           "stats": [
-            "+100% <DT_SLASH_COLOR>Slash"
+            "+150% <DT_SLASH_COLOR>Slash",
+            "+37.5% Status Duration"
           ]
         },
         {
           "stats": [
-            "+120% <DT_SLASH_COLOR>Slash"
+            "+180% <DT_SLASH_COLOR>Slash",
+            "+45% Status Duration"
           ]
         }
       ],
@@ -14081,32 +14376,38 @@
       "levelStats": [
         {
           "stats": [
-            "+20% <DT_IMPACT_COLOR>Impact"
+            "+30% <DT_IMPACT_COLOR>Impact",
+            "+10% Damage"
           ]
         },
         {
           "stats": [
-            "+40% <DT_IMPACT_COLOR>Impact"
+            "+60% <DT_IMPACT_COLOR>Impact",
+            "+20% Damage"
           ]
         },
         {
           "stats": [
-            "+60% <DT_IMPACT_COLOR>Impact"
+            "+90% <DT_IMPACT_COLOR>Impact",
+            "+30% Damage"
           ]
         },
         {
           "stats": [
-            "+80% <DT_IMPACT_COLOR>Impact"
+            "+120% <DT_IMPACT_COLOR>Impact",
+            "+40% Damage"
           ]
         },
         {
           "stats": [
-            "+100% <DT_IMPACT_COLOR>Impact"
+            "+150% <DT_IMPACT_COLOR>Impact",
+            "+50% Damage"
           ]
         },
         {
           "stats": [
-            "+120% <DT_IMPACT_COLOR>Impact"
+            "+180% <DT_IMPACT_COLOR>Impact",
+            "+60% Damage"
           ]
         }
       ],
@@ -14124,32 +14425,38 @@
       "levelStats": [
         {
           "stats": [
-            "+20% <DT_PUNCTURE_COLOR>Puncture"
+            "+30% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+40% <DT_PUNCTURE_COLOR>Puncture"
+            "+60% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+60% <DT_PUNCTURE_COLOR>Puncture"
+            "+90% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+80% <DT_PUNCTURE_COLOR>Puncture"
+            "+120% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+100% <DT_PUNCTURE_COLOR>Puncture"
+            "+150% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+120% <DT_PUNCTURE_COLOR>Puncture"
+            "+180% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         }
       ],
@@ -14382,22 +14689,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_PUNCTURE_COLOR>Puncture"
+            "+25% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
           "stats": [
-            "+30% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_PUNCTURE_COLOR>Puncture"
+            "+50% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
@@ -14407,7 +14704,17 @@
         },
         {
           "stats": [
-            "+90% <DT_PUNCTURE_COLOR>Puncture"
+            "+100% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+125% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+150% <DT_PUNCTURE_COLOR>Puncture"
           ]
         }
       ],
@@ -16368,6 +16675,43 @@
       "uniqueName": "/Lotus/Upgrades/Mods/Shotgun/DualStat/CorruptedAccuracyFireRateShotgun"
     },
     {
+      "baseDrain": 4,
+      "codexSecret": false,
+      "compatName": "Shotgun",
+      "fusionLimit": 3,
+      "levelStats": [
+        {
+          "stats": [
+            "+15% <DT_CORROSIVE_COLOR>Corrosive",
+            "+10% Critical Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+30% <DT_CORROSIVE_COLOR>Corrosive",
+            "+20% Critical Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+45% <DT_CORROSIVE_COLOR>Corrosive",
+            "+30% Critical Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+60% <DT_CORROSIVE_COLOR>Corrosive",
+            "+40% Critical Damage"
+          ]
+        }
+      ],
+      "name": "Caustic Ravage",
+      "polarity": "AP_ATTACK",
+      "rarity": "RARE",
+      "type": "PRIMARY",
+      "uniqueName": "/Lotus/Upgrades/Mods/Shotgun/DualStat/CorrosiveCritDamageShotgunMod"
+    },
+    {
       "baseDrain": 2,
       "codexSecret": false,
       "compatName": "Shotgun",
@@ -16450,25 +16794,25 @@
         {
           "stats": [
             "+15% Fire Rate",
-            "+15% <DT_PUNCTURE_COLOR>Puncture"
+            "+22.5% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
           "stats": [
             "+30% Fire Rate",
-            "+30% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+45% Fire Rate",
             "+45% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
           "stats": [
+            "+45% Fire Rate",
+            "+67.5% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
             "+60% Fire Rate",
-            "+60% <DT_PUNCTURE_COLOR>Puncture"
+            "+90% <DT_PUNCTURE_COLOR>Puncture"
           ]
         }
       ],
@@ -16759,67 +17103,67 @@
         {
           "stats": [
             "+4% Ability Strength",
-            "+1% <DT_SENTIENT>Tau Resistance"
+            "+1% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+8% Ability Strength",
-            "+2% <DT_SENTIENT>Tau Resistance"
+            "+2% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+12% Ability Strength",
-            "+3% <DT_SENTIENT>Tau Resistance"
+            "+3% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+16% Ability Strength",
-            "+4% <DT_SENTIENT>Tau Resistance"
+            "+4% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+20% Ability Strength",
-            "+5% <DT_SENTIENT>Tau Resistance"
+            "+5% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+24% Ability Strength",
-            "+6% <DT_SENTIENT>Tau Resistance"
+            "+6% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+28% Ability Strength",
-            "+7% <DT_SENTIENT>Tau Resistance"
+            "+7% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+32% Ability Strength",
-            "+8% <DT_SENTIENT>Tau Resistance"
+            "+8% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+36% Ability Strength",
-            "+9% <DT_SENTIENT>Tau Resistance"
+            "+9% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+40% Ability Strength",
-            "+10% <DT_SENTIENT>Tau Resistance"
+            "+10% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+44% Ability Strength",
-            "+11% <DT_SENTIENT>Tau Resistance"
+            "+11% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         }
       ],
@@ -16843,67 +17187,67 @@
         {
           "stats": [
             "+9% Armor",
-            "+1% <DT_SENTIENT>Tau Resistance"
+            "+1% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+18% Armor",
-            "+2% <DT_SENTIENT>Tau Resistance"
+            "+2% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+27% Armor",
-            "+3% <DT_SENTIENT>Tau Resistance"
+            "+3% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+36% Armor",
-            "+4% <DT_SENTIENT>Tau Resistance"
+            "+4% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+45% Armor",
-            "+5% <DT_SENTIENT>Tau Resistance"
+            "+5% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+55% Armor",
-            "+6% <DT_SENTIENT>Tau Resistance"
+            "+6% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+64% Armor",
-            "+7% <DT_SENTIENT>Tau Resistance"
+            "+7% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+73% Armor",
-            "+8% <DT_SENTIENT>Tau Resistance"
+            "+8% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+82% Armor",
-            "+9% <DT_SENTIENT>Tau Resistance"
+            "+9% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+91% Armor",
-            "+10% <DT_SENTIENT>Tau Resistance"
+            "+10% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+100% Armor",
-            "+11% <DT_SENTIENT>Tau Resistance"
+            "+11% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         }
       ],
@@ -16927,67 +17271,67 @@
         {
           "stats": [
             "+9% Health",
-            "+1% <DT_SENTIENT>Tau Resistance"
+            "+1% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+18% Health",
-            "+2% <DT_SENTIENT>Tau Resistance"
+            "+2% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+27% Health",
-            "+3% <DT_SENTIENT>Tau Resistance"
+            "+3% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+36% Health",
-            "+4% <DT_SENTIENT>Tau Resistance"
+            "+4% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+45% Health",
-            "+5% <DT_SENTIENT>Tau Resistance"
+            "+5% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+55% Health",
-            "+6% <DT_SENTIENT>Tau Resistance"
+            "+6% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+64% Health",
-            "+7% <DT_SENTIENT>Tau Resistance"
+            "+7% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+73% Health",
-            "+8% <DT_SENTIENT>Tau Resistance"
+            "+8% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+82% Health",
-            "+9% <DT_SENTIENT>Tau Resistance"
+            "+9% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+91% Health",
-            "+10% <DT_SENTIENT>Tau Resistance"
+            "+10% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         },
         {
           "stats": [
             "+100% Health",
-            "+11% <DT_SENTIENT>Tau Resistance"
+            "+11% <DT_SENTIENT_COLOR>Tau Resistance"
           ]
         }
       ],
@@ -18778,37 +19122,37 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_IMPACT_COLOR>Impact",
+            "+20% <DT_IMPACT_COLOR>Impact",
             "+10% Status Chance"
           ]
         },
         {
           "stats": [
-            "+30% <DT_IMPACT_COLOR>Impact",
+            "+40% <DT_IMPACT_COLOR>Impact",
             "+20% Status Chance"
           ]
         },
         {
           "stats": [
-            "+45% <DT_IMPACT_COLOR>Impact",
+            "+60% <DT_IMPACT_COLOR>Impact",
             "+30% Status Chance"
           ]
         },
         {
           "stats": [
-            "+60% <DT_IMPACT_COLOR>Impact",
+            "+80% <DT_IMPACT_COLOR>Impact",
             "+40% Status Chance"
           ]
         },
         {
           "stats": [
-            "+75% <DT_IMPACT_COLOR>Impact",
+            "+100% <DT_IMPACT_COLOR>Impact",
             "+50% Status Chance"
           ]
         },
         {
           "stats": [
-            "+90% <DT_IMPACT_COLOR>Impact",
+            "+120% <DT_IMPACT_COLOR>Impact",
             "+60% Status Chance"
           ]
         }
@@ -18828,37 +19172,37 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_IMPACT_COLOR>Impact",
+            "+20% <DT_IMPACT_COLOR>Impact",
             "+10% Status Chance"
           ]
         },
         {
           "stats": [
-            "+30% <DT_IMPACT_COLOR>Impact",
+            "+40% <DT_IMPACT_COLOR>Impact",
             "+20% Status Chance"
           ]
         },
         {
           "stats": [
-            "+45% <DT_IMPACT_COLOR>Impact",
+            "+60% <DT_IMPACT_COLOR>Impact",
             "+30% Status Chance"
           ]
         },
         {
           "stats": [
-            "+60% <DT_IMPACT_COLOR>Impact",
+            "+80% <DT_IMPACT_COLOR>Impact",
             "+40% Status Chance"
           ]
         },
         {
           "stats": [
-            "+75% <DT_IMPACT_COLOR>Impact",
+            "+100% <DT_IMPACT_COLOR>Impact",
             "+50% Status Chance"
           ]
         },
         {
           "stats": [
-            "+90% <DT_IMPACT_COLOR>Impact",
+            "+120% <DT_IMPACT_COLOR>Impact",
             "+60% Status Chance"
           ]
         }
@@ -19079,37 +19423,37 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_PUNCTURE_COLOR>Puncture",
+            "+20% <DT_PUNCTURE_COLOR>Puncture",
             "+10% Status Chance"
           ]
         },
         {
           "stats": [
-            "+30% <DT_PUNCTURE_COLOR>Puncture",
+            "+40% <DT_PUNCTURE_COLOR>Puncture",
             "+20% Status Chance"
           ]
         },
         {
           "stats": [
-            "+45% <DT_PUNCTURE_COLOR>Puncture",
+            "+60% <DT_PUNCTURE_COLOR>Puncture",
             "+30% Status Chance"
           ]
         },
         {
           "stats": [
-            "+60% <DT_PUNCTURE_COLOR>Puncture",
+            "+80% <DT_PUNCTURE_COLOR>Puncture",
             "+40% Status Chance"
           ]
         },
         {
           "stats": [
-            "+75% <DT_PUNCTURE_COLOR>Puncture",
+            "+100% <DT_PUNCTURE_COLOR>Puncture",
             "+50% Status Chance"
           ]
         },
         {
           "stats": [
-            "+90% <DT_PUNCTURE_COLOR>Puncture",
+            "+120% <DT_PUNCTURE_COLOR>Puncture",
             "+60% Status Chance"
           ]
         }
@@ -19179,37 +19523,37 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_PUNCTURE_COLOR>Puncture",
+            "+20% <DT_PUNCTURE_COLOR>Puncture",
             "+10% Status Chance"
           ]
         },
         {
           "stats": [
-            "+30% <DT_PUNCTURE_COLOR>Puncture",
+            "+40% <DT_PUNCTURE_COLOR>Puncture",
             "+20% Status Chance"
           ]
         },
         {
           "stats": [
-            "+45% <DT_PUNCTURE_COLOR>Puncture",
+            "+60% <DT_PUNCTURE_COLOR>Puncture",
             "+30% Status Chance"
           ]
         },
         {
           "stats": [
-            "+60% <DT_PUNCTURE_COLOR>Puncture",
+            "+80% <DT_PUNCTURE_COLOR>Puncture",
             "+40% Status Chance"
           ]
         },
         {
           "stats": [
-            "+75% <DT_PUNCTURE_COLOR>Puncture",
+            "+100% <DT_PUNCTURE_COLOR>Puncture",
             "+50% Status Chance"
           ]
         },
         {
           "stats": [
-            "+90% <DT_PUNCTURE_COLOR>Puncture",
+            "+120% <DT_PUNCTURE_COLOR>Puncture",
             "+60% Status Chance"
           ]
         }
@@ -19493,37 +19837,37 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_SLASH_COLOR>Slash",
+            "+20% <DT_SLASH_COLOR>Slash",
             "+10% Status Chance"
           ]
         },
         {
           "stats": [
-            "+30% <DT_SLASH_COLOR>Slash",
+            "+40% <DT_SLASH_COLOR>Slash",
             "+20% Status Chance"
           ]
         },
         {
           "stats": [
-            "+45% <DT_SLASH_COLOR>Slash",
+            "+60% <DT_SLASH_COLOR>Slash",
             "+30% Status Chance"
           ]
         },
         {
           "stats": [
-            "+60% <DT_SLASH_COLOR>Slash",
+            "+80% <DT_SLASH_COLOR>Slash",
             "+40% Status Chance"
           ]
         },
         {
           "stats": [
-            "+75% <DT_SLASH_COLOR>Slash",
+            "+100% <DT_SLASH_COLOR>Slash",
             "+50% Status Chance"
           ]
         },
         {
           "stats": [
-            "+90% <DT_SLASH_COLOR>Slash",
+            "+120% <DT_SLASH_COLOR>Slash",
             "+60% Status Chance"
           ]
         }
@@ -19543,37 +19887,37 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_SLASH_COLOR>Slash",
+            "+20% <DT_SLASH_COLOR>Slash",
             "+10% Status Chance"
           ]
         },
         {
           "stats": [
-            "+30% <DT_SLASH_COLOR>Slash",
+            "+40% <DT_SLASH_COLOR>Slash",
             "+20% Status Chance"
           ]
         },
         {
           "stats": [
-            "+45% <DT_SLASH_COLOR>Slash",
+            "+60% <DT_SLASH_COLOR>Slash",
             "+30% Status Chance"
           ]
         },
         {
           "stats": [
-            "+60% <DT_SLASH_COLOR>Slash",
+            "+80% <DT_SLASH_COLOR>Slash",
             "+40% Status Chance"
           ]
         },
         {
           "stats": [
-            "+75% <DT_SLASH_COLOR>Slash",
+            "+100% <DT_SLASH_COLOR>Slash",
             "+50% Status Chance"
           ]
         },
         {
           "stats": [
-            "+90% <DT_SLASH_COLOR>Slash",
+            "+120% <DT_SLASH_COLOR>Slash",
             "+60% Status Chance"
           ]
         }
@@ -19694,37 +20038,37 @@
         {
           "stats": [
             "+15% Melee Damage",
-            "+5% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+30% Melee Damage",
             "+10% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
-            "+45% Melee Damage",
-            "+15% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+60% Melee Damage",
+            "+30% Melee Damage",
             "+20% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
+            "+45% Melee Damage",
+            "+30% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+60% Melee Damage",
+            "+40% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
             "+75% Melee Damage",
-            "+25% <DT_SLASH_COLOR>Slash"
+            "+50% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
             "+90% Melee Damage",
-            "+30% <DT_SLASH_COLOR>Slash"
+            "+60% <DT_SLASH_COLOR>Slash"
           ]
         }
       ],
@@ -20381,6 +20725,49 @@
       "rarity": "RARE",
       "type": "SENTINEL",
       "uniqueName": "/Lotus/Upgrades/Mods/Sentinel/Moa/MoaMeleeMod"
+    },
+    {
+      "baseDrain": 4,
+      "codexSecret": false,
+      "compatName": "Claws",
+      "fusionLimit": 5,
+      "levelStats": [
+        {
+          "stats": [
+            "+15% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+30% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+45% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+60% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+75% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+90% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        }
+      ],
+      "name": "Sensate Claws",
+      "polarity": "AP_TACTIC",
+      "rarity": "RARE",
+      "type": "MELEE",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/KubrowTauMod"
     },
     {
       "baseDrain": 4,
@@ -21271,6 +21658,43 @@
       "baseDrain": 4,
       "codexSecret": false,
       "compatName": "Claws",
+      "fusionLimit": 3,
+      "levelStats": [
+        {
+          "stats": [
+            "+15% <DT_CORROSIVE_COLOR>Corrosive",
+            "+2.5% Attack Speed"
+          ]
+        },
+        {
+          "stats": [
+            "+30% <DT_CORROSIVE_COLOR>Corrosive",
+            "+5% Attack Speed"
+          ]
+        },
+        {
+          "stats": [
+            "+45% <DT_CORROSIVE_COLOR>Corrosive",
+            "+7.5% Attack Speed"
+          ]
+        },
+        {
+          "stats": [
+            "+60% <DT_CORROSIVE_COLOR>Corrosive",
+            "+10% Attack Speed"
+          ]
+        }
+      ],
+      "name": "Caustic Furor",
+      "polarity": "AP_ATTACK",
+      "rarity": "RARE",
+      "type": "MELEE",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/DualStat/KubrowCorrosiveEventMeleeMod"
+    },
+    {
+      "baseDrain": 4,
+      "codexSecret": false,
+      "compatName": "Claws",
       "fusionLimit": 10,
       "levelStats": [
         {
@@ -22132,6 +22556,39 @@
       "baseDrain": 6,
       "codexSecret": false,
       "compatName": "Rifle",
+      "fusionLimit": 3,
+      "levelStats": [
+        {
+          "stats": [
+            "+150% Weakpoint Damage to enemies open to Mercy Kills"
+          ]
+        },
+        {
+          "stats": [
+            "+200% Weakpoint Damage to enemies open to Mercy Kills"
+          ]
+        },
+        {
+          "stats": [
+            "+250% Weakpoint Damage to enemies open to Mercy Kills"
+          ]
+        },
+        {
+          "stats": [
+            "+300% Weakpoint Damage to enemies open to Mercy Kills"
+          ]
+        }
+      ],
+      "name": "Exploitation",
+      "polarity": "AP_TACTIC",
+      "rarity": "RARE",
+      "type": "PRIMARY",
+      "uniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponWeakpointMercyKillRifleMod"
+    },
+    {
+      "baseDrain": 6,
+      "codexSecret": false,
+      "compatName": "Rifle",
       "fusionLimit": 10,
       "levelStats": [
         {
@@ -22249,6 +22706,49 @@
       "rarity": "UNCOMMON",
       "type": "PRIMARY",
       "uniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponToxinDamageMod"
+    },
+    {
+      "baseDrain": 6,
+      "codexSecret": false,
+      "compatName": "Rifle",
+      "fusionLimit": 5,
+      "levelStats": [
+        {
+          "stats": [
+            "+15% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+30% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+45% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+60% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+75% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+90% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        }
+      ],
+      "name": "Sensate Rounds",
+      "polarity": "AP_TACTIC",
+      "rarity": "UNCOMMON",
+      "type": "PRIMARY",
+      "uniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponTauDamageMod"
     },
     {
       "baseDrain": 4,
@@ -22467,22 +22967,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_SLASH_COLOR>Slash"
+            "+25% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
-            "+30% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_SLASH_COLOR>Slash"
+            "+50% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
@@ -22492,7 +22982,17 @@
         },
         {
           "stats": [
-            "+90% <DT_SLASH_COLOR>Slash"
+            "+100% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+125% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+150% <DT_SLASH_COLOR>Slash"
           ]
         }
       ],
@@ -22501,6 +23001,55 @@
       "rarity": "COMMON",
       "type": "PRIMARY",
       "uniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponSlashDamageMod"
+    },
+    {
+      "baseDrain": 6,
+      "codexSecret": false,
+      "compatName": "Rifle",
+      "fusionLimit": 5,
+      "levelStats": [
+        {
+          "stats": [
+            "+30% Weak Point Damage",
+            "+10% <DT_ELECTRICITY_COLOR>Electricity"
+          ]
+        },
+        {
+          "stats": [
+            "+60% Weak Point Damage",
+            "+20% <DT_ELECTRICITY_COLOR>Electricity"
+          ]
+        },
+        {
+          "stats": [
+            "+90% Weak Point Damage",
+            "+30% <DT_ELECTRICITY_COLOR>Electricity"
+          ]
+        },
+        {
+          "stats": [
+            "+120% Weak Point Damage",
+            "+40% <DT_ELECTRICITY_COLOR>Electricity"
+          ]
+        },
+        {
+          "stats": [
+            "+150% Weak Point Damage",
+            "+50% <DT_ELECTRICITY_COLOR>Electricity"
+          ]
+        },
+        {
+          "stats": [
+            "+180% Weak Point Damage",
+            "+60% <DT_ELECTRICITY_COLOR>Electricity"
+          ]
+        }
+      ],
+      "name": "Focus Fire",
+      "polarity": "AP_TACTIC",
+      "rarity": "RARE",
+      "type": "PRIMARY",
+      "uniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponRifleWeakpointDamageMod"
     },
     {
       "baseDrain": 2,
@@ -22880,22 +23429,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_IMPACT_COLOR>Impact"
+            "+25% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
           "stats": [
-            "+30% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_IMPACT_COLOR>Impact"
+            "+50% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
@@ -22905,7 +23444,17 @@
         },
         {
           "stats": [
-            "+90% <DT_IMPACT_COLOR>Impact"
+            "+100% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+125% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+150% <DT_IMPACT_COLOR>Impact"
           ]
         }
       ],
@@ -23433,32 +23982,38 @@
       "levelStats": [
         {
           "stats": [
-            "+20% <DT_SLASH_COLOR>Slash"
+            "+30% <DT_SLASH_COLOR>Slash",
+            "+7.5% Status Duration"
           ]
         },
         {
           "stats": [
-            "+40% <DT_SLASH_COLOR>Slash"
+            "+60% <DT_SLASH_COLOR>Slash",
+            "+15% Status Duration"
           ]
         },
         {
           "stats": [
-            "+60% <DT_SLASH_COLOR>Slash"
+            "+90% <DT_SLASH_COLOR>Slash",
+            "+22.5% Status Duration"
           ]
         },
         {
           "stats": [
-            "+80% <DT_SLASH_COLOR>Slash"
+            "+120% <DT_SLASH_COLOR>Slash",
+            "+30% Status Duration"
           ]
         },
         {
           "stats": [
-            "+100% <DT_SLASH_COLOR>Slash"
+            "+150% <DT_SLASH_COLOR>Slash",
+            "+37.5% Status Duration"
           ]
         },
         {
           "stats": [
-            "+120% <DT_SLASH_COLOR>Slash"
+            "+180% <DT_SLASH_COLOR>Slash",
+            "+45% Status Duration"
           ]
         }
       ],
@@ -23476,32 +24031,38 @@
       "levelStats": [
         {
           "stats": [
-            "+20% <DT_IMPACT_COLOR>Impact"
+            "+30% <DT_IMPACT_COLOR>Impact",
+            "+10% Damage"
           ]
         },
         {
           "stats": [
-            "+40% <DT_IMPACT_COLOR>Impact"
+            "+60% <DT_IMPACT_COLOR>Impact",
+            "+20% Damage"
           ]
         },
         {
           "stats": [
-            "+60% <DT_IMPACT_COLOR>Impact"
+            "+90% <DT_IMPACT_COLOR>Impact",
+            "+30% Damage"
           ]
         },
         {
           "stats": [
-            "+80% <DT_IMPACT_COLOR>Impact"
+            "+120% <DT_IMPACT_COLOR>Impact",
+            "+40% Damage"
           ]
         },
         {
           "stats": [
-            "+100% <DT_IMPACT_COLOR>Impact"
+            "+150% <DT_IMPACT_COLOR>Impact",
+            "+50% Damage"
           ]
         },
         {
           "stats": [
-            "+120% <DT_IMPACT_COLOR>Impact"
+            "+180% <DT_IMPACT_COLOR>Impact",
+            "+60% Damage"
           ]
         }
       ],
@@ -23519,32 +24080,38 @@
       "levelStats": [
         {
           "stats": [
-            "+20% <DT_PUNCTURE_COLOR>Puncture"
+            "+30% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+40% <DT_PUNCTURE_COLOR>Puncture"
+            "+60% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+60% <DT_PUNCTURE_COLOR>Puncture"
+            "+90% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+80% <DT_PUNCTURE_COLOR>Puncture"
+            "+120% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+100% <DT_PUNCTURE_COLOR>Puncture"
+            "+150% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+120% <DT_PUNCTURE_COLOR>Puncture"
+            "+180% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         }
       ],
@@ -24034,22 +24601,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_PUNCTURE_COLOR>Puncture"
+            "+25% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
           "stats": [
-            "+30% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_PUNCTURE_COLOR>Puncture"
+            "+50% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
@@ -24059,7 +24616,17 @@
         },
         {
           "stats": [
-            "+90% <DT_PUNCTURE_COLOR>Puncture"
+            "+100% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+125% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+150% <DT_PUNCTURE_COLOR>Puncture"
           ]
         }
       ],
@@ -25801,92 +26368,6 @@
     {
       "baseDrain": 2,
       "codexSecret": false,
-      "compatName": "Zylok",
-      "fusionLimit": 5,
-      "levelStats": [
-        {
-          "stats": [
-            "Headshots on Eximus enemies increase Secondary Damage by +100% for 10 secs."
-          ]
-        },
-        {
-          "stats": [
-            "Headshots on Eximus enemies increase Secondary Damage by +200% for 10 secs."
-          ]
-        },
-        {
-          "stats": [
-            "Headshots on Eximus enemies increase Secondary Damage by +300% for 10 secs."
-          ]
-        },
-        {
-          "stats": [
-            "Headshots on Eximus enemies increase Secondary Damage by +400% for 10 secs."
-          ]
-        },
-        {
-          "stats": [
-            "Headshots on Eximus enemies increase Secondary Damage by +500% for 10 secs."
-          ]
-        },
-        {
-          "stats": [
-            "Headshots on Eximus enemies increase Secondary Damage by +600% for 10 secs."
-          ]
-        }
-      ],
-      "name": "Eximus Advantage",
-      "polarity": "AP_ATTACK",
-      "rarity": "RARE",
-      "type": "SECONDARY",
-      "uniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveZylokAugmentMod"
-    },
-    {
-      "baseDrain": 4,
-      "codexSecret": false,
-      "compatName": "Tigris",
-      "fusionLimit": 5,
-      "levelStats": [
-        {
-          "stats": [
-            "If 5 pellets are headshots, increase reload speed by +20% for 3s."
-          ]
-        },
-        {
-          "stats": [
-            "If 5 pellets are headshots, increase reload speed by +40% for 3s."
-          ]
-        },
-        {
-          "stats": [
-            "If 5 pellets are headshots, increase reload speed by +60% for 3s."
-          ]
-        },
-        {
-          "stats": [
-            "If 5 pellets are headshots, increase reload speed by +80% for 3s."
-          ]
-        },
-        {
-          "stats": [
-            "If 5 pellets are headshots, increase reload speed by +100% for 3s."
-          ]
-        },
-        {
-          "stats": [
-            "If 5 pellets are headshots, increase reload speed by +120% for 3s."
-          ]
-        }
-      ],
-      "name": "Combat Reload",
-      "polarity": "AP_TACTIC",
-      "rarity": "RARE",
-      "type": "PRIMARY",
-      "uniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveTigrisAugmentMod"
-    },
-    {
-      "baseDrain": 2,
-      "codexSecret": false,
       "compatName": "Tiberon",
       "fusionLimit": 5,
       "levelStats": [
@@ -26059,61 +26540,6 @@
     {
       "baseDrain": 2,
       "codexSecret": false,
-      "compatName": "Gorgon",
-      "fusionLimit": 5,
-      "levelStats": [
-        {
-          "stats": [
-            "+15% Magazine Capacity",
-            "+15% Ammo Maximum",
-            "Inflicting 20 cumulative attacks on an enemy will petrify them for 5s."
-          ]
-        },
-        {
-          "stats": [
-            "+30% Magazine Capacity",
-            "+30% Ammo Maximum",
-            "Inflicting 20 cumulative attacks on an enemy will petrify them for 5s."
-          ]
-        },
-        {
-          "stats": [
-            "+45% Magazine Capacity",
-            "+45% Ammo Maximum",
-            "Inflicting 20 cumulative attacks on an enemy will petrify them for 5s."
-          ]
-        },
-        {
-          "stats": [
-            "+60% Magazine Capacity",
-            "+60% Ammo Maximum",
-            "Inflicting 20 cumulative attacks on an enemy will petrify them for 5s."
-          ]
-        },
-        {
-          "stats": [
-            "+75% Magazine Capacity",
-            "+75% Ammo Maximum",
-            "Inflicting 20 cumulative attacks on an enemy will petrify them for 5s."
-          ]
-        },
-        {
-          "stats": [
-            "+90% Magazine Capacity",
-            "+90% Ammo Maximum",
-            "Inflicting 20 cumulative attacks on an enemy will petrify them for 5s."
-          ]
-        }
-      ],
-      "name": "Metamorphic Magazine",
-      "polarity": "AP_TACTIC",
-      "rarity": "RARE",
-      "type": "PRIMARY",
-      "uniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveGorgonAugmentMod"
-    },
-    {
-      "baseDrain": 2,
-      "codexSecret": false,
       "compatName": "Embolist",
       "fusionLimit": 5,
       "levelStats": [
@@ -26239,49 +26665,6 @@
       "rarity": "RARE",
       "type": "PRIMARY",
       "uniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveBasmuAugmentMod"
-    },
-    {
-      "baseDrain": 4,
-      "codexSecret": false,
-      "compatName": "Akjagara",
-      "fusionLimit": 5,
-      "levelStats": [
-        {
-          "stats": [
-            "+50% damage if no enemies are within 10m."
-          ]
-        },
-        {
-          "stats": [
-            "+100% damage if no enemies are within 10m."
-          ]
-        },
-        {
-          "stats": [
-            "+150% damage if no enemies are within 10m."
-          ]
-        },
-        {
-          "stats": [
-            "+200% damage if no enemies are within 10m."
-          ]
-        },
-        {
-          "stats": [
-            "+250% damage if no enemies are within 10m."
-          ]
-        },
-        {
-          "stats": [
-            "+300% damage if no enemies are within 10m."
-          ]
-        }
-      ],
-      "name": "Range Advantage",
-      "polarity": "AP_ATTACK",
-      "rarity": "RARE",
-      "type": "SECONDARY",
-      "uniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveAkjagaraAugmentMod"
     },
     {
       "baseDrain": 2,
@@ -27549,6 +27932,43 @@
       "rarity": "RARE",
       "type": "PRIMARY",
       "uniqueName": "/Lotus/Upgrades/Mods/Rifle/DualStat/CorruptedCritRateFireRateRifle"
+    },
+    {
+      "baseDrain": 4,
+      "codexSecret": false,
+      "compatName": "Rifle",
+      "fusionLimit": 3,
+      "levelStats": [
+        {
+          "stats": [
+            "+15% <DT_CORROSIVE_COLOR>Corrosive",
+            "+10% Fire Rate"
+          ]
+        },
+        {
+          "stats": [
+            "+30% <DT_CORROSIVE_COLOR>Corrosive",
+            "+20% Fire Rate"
+          ]
+        },
+        {
+          "stats": [
+            "+45% <DT_CORROSIVE_COLOR>Corrosive",
+            "+30% Fire Rate"
+          ]
+        },
+        {
+          "stats": [
+            "+60% <DT_CORROSIVE_COLOR>Corrosive",
+            "+40% Fire Rate"
+          ]
+        }
+      ],
+      "name": "Caustic Trigger",
+      "polarity": "AP_ATTACK",
+      "rarity": "RARE",
+      "type": "PRIMARY",
+      "uniqueName": "/Lotus/Upgrades/Mods/Rifle/DualStat/CorrosiveFireRateRifleMod"
     },
     {
       "baseDrain": 0,
@@ -31842,6 +32262,39 @@
       "baseDrain": 6,
       "codexSecret": false,
       "compatName": "Pistol",
+      "fusionLimit": 3,
+      "levelStats": [
+        {
+          "stats": [
+            "+150% Weakpoint Damage to enemies open to Mercy Kills"
+          ]
+        },
+        {
+          "stats": [
+            "+200% Weakpoint Damage to enemies open to Mercy Kills"
+          ]
+        },
+        {
+          "stats": [
+            "+250% Weakpoint Damage to enemies open to Mercy Kills"
+          ]
+        },
+        {
+          "stats": [
+            "+300% Weakpoint Damage to enemies open to Mercy Kills"
+          ]
+        }
+      ],
+      "name": "Final Mercy",
+      "polarity": "AP_TACTIC",
+      "rarity": "RARE",
+      "type": "SECONDARY",
+      "uniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponWeakpointMercyKillPistolMod"
+    },
+    {
+      "baseDrain": 6,
+      "codexSecret": false,
+      "compatName": "Pistol",
       "fusionLimit": 10,
       "levelStats": [
         {
@@ -31959,6 +32412,49 @@
       "rarity": "UNCOMMON",
       "type": "SECONDARY",
       "uniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponToxinDamageMod"
+    },
+    {
+      "baseDrain": 6,
+      "codexSecret": false,
+      "compatName": "Pistol",
+      "fusionLimit": 5,
+      "levelStats": [
+        {
+          "stats": [
+            "+15% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+30% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+45% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+60% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+75% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+90% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        }
+      ],
+      "name": "Sensate Shot",
+      "polarity": "AP_TACTIC",
+      "rarity": "UNCOMMON",
+      "type": "SECONDARY",
+      "uniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponTauDamageMod"
     },
     {
       "baseDrain": 2,
@@ -32090,22 +32586,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_SLASH_COLOR>Slash"
+            "+25% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
-            "+30% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_SLASH_COLOR>Slash"
+            "+50% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
@@ -32115,7 +32601,17 @@
         },
         {
           "stats": [
-            "+90% <DT_SLASH_COLOR>Slash"
+            "+100% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+125% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+150% <DT_SLASH_COLOR>Slash"
           ]
         }
       ],
@@ -32355,6 +32851,55 @@
       "rarity": "UNCOMMON",
       "type": "SECONDARY",
       "uniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponPistolZoomFovMod"
+    },
+    {
+      "baseDrain": 6,
+      "codexSecret": false,
+      "compatName": "Pistol",
+      "fusionLimit": 5,
+      "levelStats": [
+        {
+          "stats": [
+            "+30% Weak Point Damage",
+            "+10% <DT_FREEZE_COLOR>Cold"
+          ]
+        },
+        {
+          "stats": [
+            "+60% Weak Point Damage",
+            "+20% <DT_FREEZE_COLOR>Cold"
+          ]
+        },
+        {
+          "stats": [
+            "+90% Weak Point Damage",
+            "+30% <DT_FREEZE_COLOR>Cold"
+          ]
+        },
+        {
+          "stats": [
+            "+120% Weak Point Damage",
+            "+40% <DT_FREEZE_COLOR>Cold"
+          ]
+        },
+        {
+          "stats": [
+            "+150% Weak Point Damage",
+            "+50% <DT_FREEZE_COLOR>Cold"
+          ]
+        },
+        {
+          "stats": [
+            "+180% Weak Point Damage",
+            "+60% <DT_FREEZE_COLOR>Cold"
+          ]
+        }
+      ],
+      "name": "Crack Shot",
+      "polarity": "AP_TACTIC",
+      "rarity": "RARE",
+      "type": "SECONDARY",
+      "uniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponPistolWeakpointDamageMod"
     },
     {
       "baseDrain": 4,
@@ -32657,22 +33202,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_IMPACT_COLOR>Impact"
+            "+25% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
           "stats": [
-            "+30% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_IMPACT_COLOR>Impact"
+            "+50% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
@@ -32682,7 +33217,17 @@
         },
         {
           "stats": [
-            "+90% <DT_IMPACT_COLOR>Impact"
+            "+100% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+125% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+150% <DT_IMPACT_COLOR>Impact"
           ]
         }
       ],
@@ -32951,32 +33496,38 @@
       "levelStats": [
         {
           "stats": [
-            "+20% <DT_SLASH_COLOR>Slash"
+            "+30% <DT_SLASH_COLOR>Slash",
+            "+7.5% Status Duration"
           ]
         },
         {
           "stats": [
-            "+40% <DT_SLASH_COLOR>Slash"
+            "+60% <DT_SLASH_COLOR>Slash",
+            "+15% Status Duration"
           ]
         },
         {
           "stats": [
-            "+60% <DT_SLASH_COLOR>Slash"
+            "+90% <DT_SLASH_COLOR>Slash",
+            "+22.5% Status Duration"
           ]
         },
         {
           "stats": [
-            "+80% <DT_SLASH_COLOR>Slash"
+            "+120% <DT_SLASH_COLOR>Slash",
+            "+30% Status Duration"
           ]
         },
         {
           "stats": [
-            "+100% <DT_SLASH_COLOR>Slash"
+            "+150% <DT_SLASH_COLOR>Slash",
+            "+37.5% Status Duration"
           ]
         },
         {
           "stats": [
-            "+120% <DT_SLASH_COLOR>Slash"
+            "+180% <DT_SLASH_COLOR>Slash",
+            "+45% Status Duration"
           ]
         }
       ],
@@ -32994,32 +33545,38 @@
       "levelStats": [
         {
           "stats": [
-            "+20% <DT_PUNCTURE_COLOR>Puncture"
+            "+30% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+40% <DT_PUNCTURE_COLOR>Puncture"
+            "+60% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+60% <DT_PUNCTURE_COLOR>Puncture"
+            "+90% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+80% <DT_PUNCTURE_COLOR>Puncture"
+            "+120% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+100% <DT_PUNCTURE_COLOR>Puncture"
+            "+150% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+120% <DT_PUNCTURE_COLOR>Puncture"
+            "+180% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         }
       ],
@@ -33037,32 +33594,38 @@
       "levelStats": [
         {
           "stats": [
-            "+20% <DT_IMPACT_COLOR>Impact"
+            "+30% <DT_IMPACT_COLOR>Impact",
+            "+10% Damage"
           ]
         },
         {
           "stats": [
-            "+40% <DT_IMPACT_COLOR>Impact"
+            "+60% <DT_IMPACT_COLOR>Impact",
+            "+20% Damage"
           ]
         },
         {
           "stats": [
-            "+60% <DT_IMPACT_COLOR>Impact"
+            "+90% <DT_IMPACT_COLOR>Impact",
+            "+30% Damage"
           ]
         },
         {
           "stats": [
-            "+80% <DT_IMPACT_COLOR>Impact"
+            "+120% <DT_IMPACT_COLOR>Impact",
+            "+40% Damage"
           ]
         },
         {
           "stats": [
-            "+100% <DT_IMPACT_COLOR>Impact"
+            "+150% <DT_IMPACT_COLOR>Impact",
+            "+50% Damage"
           ]
         },
         {
           "stats": [
-            "+120% <DT_IMPACT_COLOR>Impact"
+            "+180% <DT_IMPACT_COLOR>Impact",
+            "+60% Damage"
           ]
         }
       ],
@@ -33397,22 +33960,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_PUNCTURE_COLOR>Puncture"
+            "+25% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
           "stats": [
-            "+30% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_PUNCTURE_COLOR>Puncture"
+            "+50% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
@@ -33422,7 +33975,17 @@
         },
         {
           "stats": [
-            "+90% <DT_PUNCTURE_COLOR>Puncture"
+            "+100% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+125% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+150% <DT_PUNCTURE_COLOR>Puncture"
           ]
         }
       ],
@@ -35886,6 +36449,43 @@
     {
       "baseDrain": 4,
       "codexSecret": false,
+      "compatName": "Pistol",
+      "fusionLimit": 3,
+      "levelStats": [
+        {
+          "stats": [
+            "+15% <DT_CORROSIVE_COLOR>Corrosive",
+            "+10% Critical Chance"
+          ]
+        },
+        {
+          "stats": [
+            "+30% <DT_CORROSIVE_COLOR>Corrosive",
+            "+20% Critical Chance"
+          ]
+        },
+        {
+          "stats": [
+            "+45% <DT_CORROSIVE_COLOR>Corrosive",
+            "+30% Critical Chance"
+          ]
+        },
+        {
+          "stats": [
+            "+60% <DT_CORROSIVE_COLOR>Corrosive",
+            "+40% Critical Chance"
+          ]
+        }
+      ],
+      "name": "Caustic Scope",
+      "polarity": "AP_ATTACK",
+      "rarity": "RARE",
+      "type": "SECONDARY",
+      "uniqueName": "/Lotus/Upgrades/Mods/Pistol/DualStat/CorrosiveCritChancePistolMod"
+    },
+    {
+      "baseDrain": 4,
+      "codexSecret": false,
       "compatName": "WARFRAME",
       "fusionLimit": 5,
       "isUtility": true,
@@ -37715,6 +38315,49 @@
       "uniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponToxinDamageMod"
     },
     {
+      "baseDrain": 6,
+      "codexSecret": false,
+      "compatName": "Melee",
+      "fusionLimit": 5,
+      "levelStats": [
+        {
+          "stats": [
+            "+15% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+30% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+45% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+60% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+75% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+90% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        }
+      ],
+      "name": "Sensate Strike",
+      "polarity": "AP_TACTIC",
+      "rarity": "UNCOMMON",
+      "type": "MELEE",
+      "uniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponTauDamageMod"
+    },
+    {
       "baseDrain": 2,
       "codexSecret": false,
       "compatName": "Melee",
@@ -37765,22 +38408,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_SLASH_COLOR>Slash"
+            "+25% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
-            "+30% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_SLASH_COLOR>Slash"
+            "+50% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
@@ -37790,7 +38423,17 @@
         },
         {
           "stats": [
-            "+90% <DT_SLASH_COLOR>Slash"
+            "+100% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+125% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+150% <DT_SLASH_COLOR>Slash"
           ]
         }
       ],
@@ -38471,22 +39114,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_IMPACT_COLOR>Impact"
+            "+25% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
           "stats": [
-            "+30% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_IMPACT_COLOR>Impact"
+            "+50% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
@@ -38496,7 +39129,17 @@
         },
         {
           "stats": [
-            "+90% <DT_IMPACT_COLOR>Impact"
+            "+100% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+125% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+150% <DT_IMPACT_COLOR>Impact"
           ]
         }
       ],
@@ -39079,32 +39722,38 @@
       "levelStats": [
         {
           "stats": [
-            "+20% <DT_SLASH_COLOR>Slash"
+            "+30% <DT_SLASH_COLOR>Slash",
+            "+7.5% Status Duration"
           ]
         },
         {
           "stats": [
-            "+40% <DT_SLASH_COLOR>Slash"
+            "+60% <DT_SLASH_COLOR>Slash",
+            "+15% Status Duration"
           ]
         },
         {
           "stats": [
-            "+60% <DT_SLASH_COLOR>Slash"
+            "+90% <DT_SLASH_COLOR>Slash",
+            "+22.5% Status Duration"
           ]
         },
         {
           "stats": [
-            "+80% <DT_SLASH_COLOR>Slash"
+            "+120% <DT_SLASH_COLOR>Slash",
+            "+30% Status Duration"
           ]
         },
         {
           "stats": [
-            "+100% <DT_SLASH_COLOR>Slash"
+            "+150% <DT_SLASH_COLOR>Slash",
+            "+37.5% Status Duration"
           ]
         },
         {
           "stats": [
-            "+120% <DT_SLASH_COLOR>Slash"
+            "+180% <DT_SLASH_COLOR>Slash",
+            "+45% Status Duration"
           ]
         }
       ],
@@ -39122,32 +39771,38 @@
       "levelStats": [
         {
           "stats": [
-            "+20% <DT_PUNCTURE_COLOR>Puncture"
+            "+30% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+40% <DT_PUNCTURE_COLOR>Puncture"
+            "+60% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+60% <DT_PUNCTURE_COLOR>Puncture"
+            "+90% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+80% <DT_PUNCTURE_COLOR>Puncture"
+            "+120% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+100% <DT_PUNCTURE_COLOR>Puncture"
+            "+150% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         },
         {
           "stats": [
-            "+120% <DT_PUNCTURE_COLOR>Puncture"
+            "+180% <DT_PUNCTURE_COLOR>Puncture",
+            "Increase max stacks of <DT_PUNCTURE_COLOR>Puncture Status by +1"
           ]
         }
       ],
@@ -39165,32 +39820,38 @@
       "levelStats": [
         {
           "stats": [
-            "+20% <DT_IMPACT_COLOR>Impact"
+            "+30% <DT_IMPACT_COLOR>Impact",
+            "+10% Melee Damage"
           ]
         },
         {
           "stats": [
-            "+40% <DT_IMPACT_COLOR>Impact"
+            "+60% <DT_IMPACT_COLOR>Impact",
+            "+20% Melee Damage"
           ]
         },
         {
           "stats": [
-            "+60% <DT_IMPACT_COLOR>Impact"
+            "+90% <DT_IMPACT_COLOR>Impact",
+            "+30% Melee Damage"
           ]
         },
         {
           "stats": [
-            "+80% <DT_IMPACT_COLOR>Impact"
+            "+120% <DT_IMPACT_COLOR>Impact",
+            "+40% Melee Damage"
           ]
         },
         {
           "stats": [
-            "+100% <DT_IMPACT_COLOR>Impact"
+            "+150% <DT_IMPACT_COLOR>Impact",
+            "+50% Melee Damage"
           ]
         },
         {
           "stats": [
-            "+120% <DT_IMPACT_COLOR>Impact"
+            "+180% <DT_IMPACT_COLOR>Impact",
+            "+60% Melee Damage"
           ]
         }
       ],
@@ -39473,22 +40134,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_PUNCTURE_COLOR>Puncture"
+            "+25% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
           "stats": [
-            "+30% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_PUNCTURE_COLOR>Puncture"
+            "+50% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
@@ -39498,7 +40149,17 @@
         },
         {
           "stats": [
-            "+90% <DT_PUNCTURE_COLOR>Puncture"
+            "+100% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+125% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+150% <DT_PUNCTURE_COLOR>Puncture"
           ]
         }
       ],
@@ -40232,22 +40893,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_IMPACT_COLOR>Impact"
+            "+25% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
           "stats": [
-            "+30% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_IMPACT_COLOR>Impact"
+            "+50% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
@@ -40257,22 +40908,12 @@
         },
         {
           "stats": [
-            "+90% <DT_IMPACT_COLOR>Impact"
+            "+100% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
           "stats": [
-            "+105% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+120% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+135% <DT_IMPACT_COLOR>Impact"
+            "+125% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
@@ -40282,7 +40923,27 @@
         },
         {
           "stats": [
-            "+165% <DT_IMPACT_COLOR>Impact"
+            "+175% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+200% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+225% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+250% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+275% <DT_IMPACT_COLOR>Impact"
           ]
         }
       ],
@@ -41025,26 +41686,26 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_SLASH_COLOR>Slash",
-            "+20% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+30% <DT_SLASH_COLOR>Slash",
-            "+40% <DT_PUNCTURE_COLOR>Puncture"
+            "+22.5% <DT_SLASH_COLOR>Slash",
+            "+27.5% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
           "stats": [
             "+45% <DT_SLASH_COLOR>Slash",
-            "+60% <DT_PUNCTURE_COLOR>Puncture"
+            "+55% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
           "stats": [
-            "+60% <DT_SLASH_COLOR>Slash",
-            "+80% <DT_PUNCTURE_COLOR>Puncture"
+            "+67.5% <DT_SLASH_COLOR>Slash",
+            "+82.5% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+90% <DT_SLASH_COLOR>Slash",
+            "+110% <DT_PUNCTURE_COLOR>Puncture"
           ]
         }
       ],
@@ -41386,6 +42047,43 @@
       "rarity": "RARE",
       "type": "MELEE",
       "uniqueName": "/Lotus/Upgrades/Mods/Melee/DualStat/CorruptedDamageSpeedMod"
+    },
+    {
+      "baseDrain": 4,
+      "codexSecret": false,
+      "compatName": "Melee",
+      "fusionLimit": 3,
+      "levelStats": [
+        {
+          "stats": [
+            "+15% <DT_CORROSIVE_COLOR>Corrosive",
+            "+0.3 Range"
+          ]
+        },
+        {
+          "stats": [
+            "+30% <DT_CORROSIVE_COLOR>Corrosive",
+            "+0.5 Range"
+          ]
+        },
+        {
+          "stats": [
+            "+45% <DT_CORROSIVE_COLOR>Corrosive",
+            "+0.8 Range"
+          ]
+        },
+        {
+          "stats": [
+            "+60% <DT_CORROSIVE_COLOR>Corrosive",
+            "+1 Range"
+          ]
+        }
+      ],
+      "name": "Caustic Reach",
+      "polarity": "AP_ATTACK",
+      "rarity": "RARE",
+      "type": "MELEE",
+      "uniqueName": "/Lotus/Upgrades/Mods/Melee/DualStat/CorrosiveRangeMeleeMod"
     },
     {
       "baseDrain": 2,
@@ -43187,37 +43885,37 @@
         {
           "stats": [
             "+2.5s Combo Duration\r\n+8% Fire Rate for Secondary Weapons\r\n<LINE_SEPARATOR>",
-            "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in 15m"
+            "Melee kills apply <DT_EXPLOSION_COLOR> Blast Status Effect and stagger enemies in 15m"
           ]
         },
         {
           "stats": [
             "+5s Combo Duration\r\n+15% Fire Rate for Secondary Weapons\r\n<LINE_SEPARATOR>",
-            "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in 15m"
+            "Melee kills apply <DT_EXPLOSION_COLOR> Blast Status Effect and stagger enemies in 15m"
           ]
         },
         {
           "stats": [
             "+7.5s Combo Duration\r\n+23% Fire Rate for Secondary Weapons\r\n<LINE_SEPARATOR>",
-            "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in 15m"
+            "Melee kills apply <DT_EXPLOSION_COLOR> Blast Status Effect and stagger enemies in 15m"
           ]
         },
         {
           "stats": [
             "+10s Combo Duration\r\n+30% Fire Rate for Secondary Weapons\r\n<LINE_SEPARATOR>",
-            "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in 15m"
+            "Melee kills apply <DT_EXPLOSION_COLOR> Blast Status Effect and stagger enemies in 15m"
           ]
         },
         {
           "stats": [
             "+12.5s Combo Duration\r\n+38% Fire Rate for Secondary Weapons\r\n<LINE_SEPARATOR>",
-            "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in 15m"
+            "Melee kills apply <DT_EXPLOSION_COLOR> Blast Status Effect and stagger enemies in 15m"
           ]
         },
         {
           "stats": [
             "+15s Combo Duration\r\n+45% Fire Rate for Secondary Weapons\r\n<LINE_SEPARATOR>",
-            "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in 15m"
+            "Melee kills apply <DT_EXPLOSION_COLOR> Blast Status Effect and stagger enemies in 15m"
           ]
         }
       ],
@@ -43730,6 +44428,42 @@
       "uniqueName": "/Lotus/Upgrades/Mods/DataSpike/Assassin/OnExecutionAmmoMod"
     },
     {
+      "baseDrain": 0,
+      "codexSecret": false,
+      "compatName": "Parazon",
+      "fusionLimit": 0,
+      "levelStats": [
+        {
+          "stats": [
+            "Enemies dispatched with Mercy Kills explode in a 9m radius for 45% of their remaining health dealing <DT_EXPLOSION_COLOR>Blast Damage."
+          ]
+        }
+      ],
+      "name": "Detonation Injector",
+      "polarity": "AP_UNIVERSAL",
+      "rarity": "COMMON",
+      "type": "PARAZON",
+      "uniqueName": "/Lotus/Upgrades/Mods/DataSpike/Assassin/ExplodeOnExecutionMod"
+    },
+    {
+      "baseDrain": 0,
+      "codexSecret": false,
+      "compatName": "Parazon",
+      "fusionLimit": 0,
+      "levelStats": [
+        {
+          "stats": [
+            "Eximus Mercy Kills refill Primary and Secondary magazines with randomly selected Elemental Ammo for 10s."
+          ]
+        }
+      ],
+      "name": "Essence Siphon",
+      "polarity": "AP_UNIVERSAL",
+      "rarity": "COMMON",
+      "type": "PARAZON",
+      "uniqueName": "/Lotus/Upgrades/Mods/DataSpike/Assassin/ElementalAmmoOnEximusExecutionMod"
+    },
+    {
       "baseDrain": 2,
       "codexSecret": false,
       "compatName": "Dread",
@@ -44072,6 +44806,49 @@
       "rarity": "UNCOMMON",
       "type": "AURA",
       "uniqueName": "/Lotus/Upgrades/Mods/Aura/PlayerWeakpointCriticalChanceAuraMod"
+    },
+    {
+      "baseDrain": -2,
+      "codexSecret": false,
+      "compatName": "AURA",
+      "fusionLimit": 5,
+      "levelStats": [
+        {
+          "stats": [
+            "Squad Receives +2% Status Chance"
+          ]
+        },
+        {
+          "stats": [
+            "Squad Receives +4% Status Chance"
+          ]
+        },
+        {
+          "stats": [
+            "Squad Receives +6% Status Chance"
+          ]
+        },
+        {
+          "stats": [
+            "Squad Receives +8% Status Chance"
+          ]
+        },
+        {
+          "stats": [
+            "Squad Receives +10% Status Chance"
+          ]
+        },
+        {
+          "stats": [
+            "Squad Receives +12% Status Chance"
+          ]
+        }
+      ],
+      "name": "Elemental Focus",
+      "polarity": "AP_ATTACK",
+      "rarity": "UNCOMMON",
+      "type": "AURA",
+      "uniqueName": "/Lotus/Upgrades/Mods/Aura/PlayerStatusChanceAuraMod"
     },
     {
       "baseDrain": -2,
@@ -44502,6 +45279,49 @@
       "rarity": "UNCOMMON",
       "type": "AURA",
       "uniqueName": "/Lotus/Upgrades/Mods/Aura/PlayerPistolAmmoAuraMod"
+    },
+    {
+      "baseDrain": -2,
+      "codexSecret": false,
+      "compatName": "AURA",
+      "fusionLimit": 5,
+      "levelStats": [
+        {
+          "stats": [
+            "Squad Receives +10% Overshield Capacity"
+          ]
+        },
+        {
+          "stats": [
+            "Squad Receives +20% Overshield Capacity"
+          ]
+        },
+        {
+          "stats": [
+            "Squad Receives +30% Overshield Capacity"
+          ]
+        },
+        {
+          "stats": [
+            "Squad Receives +40% Overshield Capacity"
+          ]
+        },
+        {
+          "stats": [
+            "Squad Receives +50% Overshield Capacity"
+          ]
+        },
+        {
+          "stats": [
+            "Squad Receives +60% Overshield Capacity"
+          ]
+        }
+      ],
+      "name": "Sentient Training",
+      "polarity": "AP_DEFENSE",
+      "rarity": "UNCOMMON",
+      "type": "AURA",
+      "uniqueName": "/Lotus/Upgrades/Mods/Aura/PlayerOvershieldMaxAuraMod"
     },
     {
       "baseDrain": -2,
@@ -45950,6 +46770,49 @@
       "levelStats": [
         {
           "stats": [
+            "+20% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+40% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+60% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+80% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+100% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+120% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        }
+      ],
+      "name": "Sensate Barrel",
+      "polarity": "AP_TACTIC",
+      "rarity": "UNCOMMON",
+      "type": "ARCH-GUN",
+      "uniqueName": "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingWeaponTauDamageMod"
+    },
+    {
+      "baseDrain": 4,
+      "codexSecret": false,
+      "compatName": "Archgun",
+      "fusionLimit": 5,
+      "levelStats": [
+        {
+          "stats": [
             "+20% <DT_FREEZE_COLOR>Cold"
           ]
         },
@@ -46865,6 +47728,43 @@
       "levelStats": [
         {
           "stats": [
+            "+15% <DT_CORROSIVE_COLOR>Corrosive",
+            "+10% Ammo Maximum"
+          ]
+        },
+        {
+          "stats": [
+            "+30% <DT_CORROSIVE_COLOR>Corrosive",
+            "+20% Ammo Maximum"
+          ]
+        },
+        {
+          "stats": [
+            "+45% <DT_CORROSIVE_COLOR>Corrosive",
+            "+30% Ammo Maximum"
+          ]
+        },
+        {
+          "stats": [
+            "+60% <DT_CORROSIVE_COLOR>Corrosive",
+            "+40% Ammo Maximum"
+          ]
+        }
+      ],
+      "name": "Caustic Ammo Chain",
+      "polarity": "AP_ATTACK",
+      "rarity": "RARE",
+      "type": "ARCH-GUN",
+      "uniqueName": "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingEventCorrosiveAmmoMaxRifleMod"
+    },
+    {
+      "baseDrain": 4,
+      "codexSecret": false,
+      "compatName": "Archgun",
+      "fusionLimit": 3,
+      "levelStats": [
+        {
+          "stats": [
             "+15% <DT_FREEZE_COLOR>Cold",
             "+15% Status Chance"
           ]
@@ -46902,22 +47802,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_SLASH_COLOR>Slash"
+            "+25% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
-            "+30% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_SLASH_COLOR>Slash"
+            "+50% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
@@ -46927,7 +47817,17 @@
         },
         {
           "stats": [
-            "+90% <DT_SLASH_COLOR>Slash"
+            "+100% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+125% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+150% <DT_SLASH_COLOR>Slash"
           ]
         }
       ],
@@ -46945,22 +47845,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_PUNCTURE_COLOR>Puncture"
+            "+25% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
           "stats": [
-            "+30% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_PUNCTURE_COLOR>Puncture"
+            "+50% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
@@ -46970,7 +47860,17 @@
         },
         {
           "stats": [
-            "+90% <DT_PUNCTURE_COLOR>Puncture"
+            "+100% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+125% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+150% <DT_PUNCTURE_COLOR>Puncture"
           ]
         }
       ],
@@ -46988,22 +47888,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_IMPACT_COLOR>Impact"
+            "+25% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
           "stats": [
-            "+30% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_IMPACT_COLOR>Impact"
+            "+50% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
@@ -47013,7 +47903,17 @@
         },
         {
           "stats": [
-            "+90% <DT_IMPACT_COLOR>Impact"
+            "+100% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+125% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+150% <DT_IMPACT_COLOR>Impact"
           ]
         }
       ],
@@ -47117,7 +48017,7 @@
     },
     {
       "baseDrain": 4,
-      "codexSecret": true,
+      "codexSecret": false,
       "compatName": "Archgun",
       "fusionLimit": 10,
       "levelStats": [
@@ -47182,6 +48082,74 @@
       "rarity": "LEGENDARY",
       "type": "ARCH-GUN",
       "uniqueName": "/Lotus/Upgrades/Mods/Archwing/Rifle/Expert/ArchwingWeaponToxinDamageModExpert"
+    },
+    {
+      "baseDrain": 4,
+      "codexSecret": false,
+      "compatName": "Archgun",
+      "fusionLimit": 10,
+      "levelStats": [
+        {
+          "stats": [
+            "+17% <DT_FIRE_COLOR>Heat"
+          ]
+        },
+        {
+          "stats": [
+            "+34% <DT_FIRE_COLOR>Heat"
+          ]
+        },
+        {
+          "stats": [
+            "+51% <DT_FIRE_COLOR>Heat"
+          ]
+        },
+        {
+          "stats": [
+            "+68% <DT_FIRE_COLOR>Heat"
+          ]
+        },
+        {
+          "stats": [
+            "+85% <DT_FIRE_COLOR>Heat"
+          ]
+        },
+        {
+          "stats": [
+            "+102% <DT_FIRE_COLOR>Heat"
+          ]
+        },
+        {
+          "stats": [
+            "+119% <DT_FIRE_COLOR>Heat"
+          ]
+        },
+        {
+          "stats": [
+            "+136% <DT_FIRE_COLOR>Heat"
+          ]
+        },
+        {
+          "stats": [
+            "+153% <DT_FIRE_COLOR>Heat"
+          ]
+        },
+        {
+          "stats": [
+            "+170% <DT_FIRE_COLOR>Heat"
+          ]
+        },
+        {
+          "stats": [
+            "+187% <DT_FIRE_COLOR>Heat"
+          ]
+        }
+      ],
+      "name": "Primed Combustion Rounds",
+      "polarity": "AP_ATTACK",
+      "rarity": "LEGENDARY",
+      "type": "ARCH-GUN",
+      "uniqueName": "/Lotus/Upgrades/Mods/Archwing/Rifle/Expert/ArchwingWeaponFireDamageModExpert"
     },
     {
       "baseDrain": 6,
@@ -47293,6 +48261,49 @@
       "rarity": "UNCOMMON",
       "type": "ARCH-MELEE",
       "uniqueName": "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingWeaponToxinDamageMod"
+    },
+    {
+      "baseDrain": 4,
+      "codexSecret": false,
+      "compatName": "Archmelee",
+      "fusionLimit": 5,
+      "levelStats": [
+        {
+          "stats": [
+            "+20% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+40% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+60% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+80% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+100% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+120% <DT_SENTIENT_COLOR>Tau Damage"
+          ]
+        }
+      ],
+      "name": "Sensate Edge",
+      "polarity": "AP_TACTIC",
+      "rarity": "UNCOMMON",
+      "type": "ARCH-MELEE",
+      "uniqueName": "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingWeaponTauDamageMod"
     },
     {
       "baseDrain": 4,
@@ -47922,6 +48933,43 @@
       "levelStats": [
         {
           "stats": [
+            "+15% <DT_CORROSIVE_COLOR>Corrosive",
+            "+10% Melee Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+30% <DT_CORROSIVE_COLOR>Corrosive",
+            "+20% Melee Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+45% <DT_CORROSIVE_COLOR>Corrosive",
+            "+30% Melee Damage"
+          ]
+        },
+        {
+          "stats": [
+            "+60% <DT_CORROSIVE_COLOR>Corrosive",
+            "+40% Melee Damage"
+          ]
+        }
+      ],
+      "name": "Caustic Edge",
+      "polarity": "AP_ATTACK",
+      "rarity": "RARE",
+      "type": "ARCH-MELEE",
+      "uniqueName": "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingEventCorrosiveMeleeDamageMeleeMod"
+    },
+    {
+      "baseDrain": 4,
+      "codexSecret": false,
+      "compatName": "Archmelee",
+      "fusionLimit": 3,
+      "levelStats": [
+        {
+          "stats": [
             "+15% <DT_FREEZE_COLOR>Cold",
             "+15% Status Chance"
           ]
@@ -47959,22 +49007,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_SLASH_COLOR>Slash"
+            "+25% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
-            "+30% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_SLASH_COLOR>Slash"
+            "+50% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
@@ -47984,7 +49022,17 @@
         },
         {
           "stats": [
-            "+90% <DT_SLASH_COLOR>Slash"
+            "+100% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+125% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+150% <DT_SLASH_COLOR>Slash"
           ]
         }
       ],
@@ -48002,22 +49050,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_PUNCTURE_COLOR>Puncture"
+            "+25% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
           "stats": [
-            "+30% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_PUNCTURE_COLOR>Puncture"
+            "+50% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
@@ -48027,7 +49065,17 @@
         },
         {
           "stats": [
-            "+90% <DT_PUNCTURE_COLOR>Puncture"
+            "+100% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+125% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+150% <DT_PUNCTURE_COLOR>Puncture"
           ]
         }
       ],
@@ -48045,22 +49093,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_IMPACT_COLOR>Impact"
+            "+25% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
           "stats": [
-            "+30% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_IMPACT_COLOR>Impact"
+            "+50% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
@@ -48070,7 +49108,17 @@
         },
         {
           "stats": [
-            "+90% <DT_IMPACT_COLOR>Impact"
+            "+100% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+125% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+150% <DT_IMPACT_COLOR>Impact"
           ]
         }
       ],
@@ -55537,6 +56585,40 @@
       "levelStats": [
         {
           "stats": [
+            "Passive Augment: on Melee Kill, Inaros sacrifices <LOWER_IS_BETTER>2% Max Health to gain 10% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed."
+          ]
+        },
+        {
+          "stats": [
+            "Passive Augment: on Melee Kill, Inaros sacrifices <LOWER_IS_BETTER>2% Max Health to gain 13% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed."
+          ]
+        },
+        {
+          "stats": [
+            "Passive Augment: on Melee Kill, Inaros sacrifices <LOWER_IS_BETTER>2% Max Health to gain 16% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed."
+          ]
+        },
+        {
+          "stats": [
+            "Passive Augment: on Melee Kill, Inaros sacrifices <LOWER_IS_BETTER>2% Max Health to gain 20% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed."
+          ]
+        }
+      ],
+      "name": "Undying Rampage",
+      "polarity": "AP_POWER",
+      "rarity": "RARE",
+      "subtype": "/Lotus/Powersuits/Sandman/SandmanBaseSuit",
+      "type": "WARFRAME",
+      "uniqueName": "/Lotus/Powersuits/Sandman/SandmanPassiveAugmentCard"
+    },
+    {
+      "baseDrain": 6,
+      "codexSecret": false,
+      "compatName": "Inaros",
+      "fusionLimit": 3,
+      "levelStats": [
+        {
+          "stats": [
             "Desiccation Augment: Killing a blinded enemy with a Finisher has a 35% chance to summon a Swarm Kavat that will spread Scarab Swarm. Maximum Swarm Kavats +2."
           ]
         },
@@ -55630,6 +56712,40 @@
       "subtype": "/Lotus/Powersuits/Runner/RunnerBaseSuit",
       "type": "WARFRAME",
       "uniqueName": "/Lotus/Powersuits/Runner/RunnerRushAugmentCard"
+    },
+    {
+      "baseDrain": 6,
+      "codexSecret": false,
+      "compatName": "Gauss",
+      "fusionLimit": 3,
+      "levelStats": [
+        {
+          "stats": [
+            "Redline Augment: Accumulate up to 20 energy bolts, 1/s and 2 per enemy run over. TAP to launch a quarter of bolts at enemies. HOLD to launch them all, ending Redline."
+          ]
+        },
+        {
+          "stats": [
+            "Redline Augment: Accumulate up to 25 energy bolts, 1/s and 2 per enemy run over. TAP to launch a quarter of bolts at enemies. HOLD to launch them all, ending Redline."
+          ]
+        },
+        {
+          "stats": [
+            "Redline Augment: Accumulate up to 30 energy bolts, 1/s and 2 per enemy run over. TAP to launch a quarter of bolts at enemies. HOLD to launch them all, ending Redline."
+          ]
+        },
+        {
+          "stats": [
+            "Redline Augment: Accumulate up to 35 energy bolts, 1/s and 2 per enemy run over. TAP to launch a quarter of bolts at enemies. HOLD to launch them all, ending Redline."
+          ]
+        }
+      ],
+      "name": "Redline Barrage",
+      "polarity": "AP_POWER",
+      "rarity": "RARE",
+      "subtype": "/Lotus/Powersuits/Runner/RunnerBaseSuit",
+      "type": "WARFRAME",
+      "uniqueName": "/Lotus/Powersuits/Runner/RunnerRedlineAugmentCard"
     },
     {
       "baseDrain": 6,
@@ -60358,22 +61474,22 @@
       "levelStats": [
         {
           "stats": [
-            "Infernalis Augment: Release Fireballs for 1000<DT_FIRE_COLOR>Heat Damage with larger volleys when grabbing Vythelas' Runes during flight. Hits from Fireballs slowly charge Brimstone."
+            "Infernalis Augment: Release Fireballs for 1000 <DT_FIRE_COLOR>Heat Damage with larger volleys when grabbing Vythelas' Runes during flight. Hits from Fireballs slowly charge Brimstone."
           ]
         },
         {
           "stats": [
-            "Infernalis Augment: Release Fireballs for 1250<DT_FIRE_COLOR>Heat Damage with larger volleys when grabbing Vythelas' Runes during flight. Hits from Fireballs slowly charge Brimstone."
+            "Infernalis Augment: Release Fireballs for 1250 <DT_FIRE_COLOR>Heat Damage with larger volleys when grabbing Vythelas' Runes during flight. Hits from Fireballs slowly charge Brimstone."
           ]
         },
         {
           "stats": [
-            "Infernalis Augment: Release Fireballs for 1350<DT_FIRE_COLOR>Heat Damage with larger volleys when grabbing Vythelas' Runes during flight. Hits from Fireballs slowly charge Brimstone."
+            "Infernalis Augment: Release Fireballs for 1350 <DT_FIRE_COLOR>Heat Damage with larger volleys when grabbing Vythelas' Runes during flight. Hits from Fireballs slowly charge Brimstone."
           ]
         },
         {
           "stats": [
-            "Infernalis Augment: Release Fireballs for 1500<DT_FIRE_COLOR>Heat Damage with larger volleys when grabbing Vythelas' Runes during flight. Hits from Fireballs slowly charge Brimstone."
+            "Infernalis Augment: Release Fireballs for 1500 <DT_FIRE_COLOR>Heat Damage with larger volleys when grabbing Vythelas' Runes during flight. Hits from Fireballs slowly charge Brimstone."
           ]
         }
       ],
@@ -60383,6 +61499,40 @@
       "subtype": "/Lotus/Powersuits/DemonFrame/DemonFrameBaseSuit",
       "type": "WARFRAME",
       "uniqueName": "/Lotus/Powersuits/DemonFrame/DemonFrameFireBallAugmentCard"
+    },
+    {
+      "baseDrain": 6,
+      "codexSecret": false,
+      "compatName": "Dagath",
+      "fusionLimit": 3,
+      "levelStats": [
+        {
+          "stats": [
+            "Rakhali's Cavalry Augment: Dagath mounts her warhorse Rakhali. Trampling foes or Secondary kills while mounted increase Max Health by 10% and add 0.2% Life Steal for Dagath and her allies for 30s."
+          ]
+        },
+        {
+          "stats": [
+            "Rakhali's Cavalry Augment: Dagath mounts her warhorse Rakhali. Trampling foes or Secondary kills while mounted increase Max Health by 12% and add 0.3% Life Steal for Dagath and her allies for 30s."
+          ]
+        },
+        {
+          "stats": [
+            "Rakhali's Cavalry Augment: Dagath mounts her warhorse Rakhali. Trampling foes or Secondary kills while mounted increase Max Health by 13% and add 0.4% Life Steal for Dagath and her allies for 30s."
+          ]
+        },
+        {
+          "stats": [
+            "Rakhali's Cavalry Augment: Dagath mounts her warhorse Rakhali. Trampling foes or Secondary kills while mounted increase Max Health by 15% and add 0.5% Life Steal for Dagath and her allies for 30s."
+          ]
+        }
+      ],
+      "name": "Rakhali's Charge",
+      "polarity": "AP_POWER",
+      "rarity": "RARE",
+      "subtype": "/Lotus/Powersuits/Dagath/DagathBaseSuit",
+      "type": "WARFRAME",
+      "uniqueName": "/Lotus/Powersuits/Dagath/DagathHorseAugmentCard"
     },
     {
       "baseDrain": 6,
@@ -60656,6 +61806,40 @@
       "subtype": "/Lotus/Powersuits/Choir/ChoirBaseSuit",
       "type": "WARFRAME",
       "uniqueName": "/Lotus/Powersuits/Choir/ChoirPoolAugmentCard"
+    },
+    {
+      "baseDrain": 6,
+      "codexSecret": false,
+      "compatName": "Jade",
+      "fusionLimit": 3,
+      "levelStats": [
+        {
+          "stats": [
+            "Glory On High Augment: Glory on High kills add 5% Melee <DT_FIRE_COLOR>Heat Damage for 10s after Glory ends, using Melee ends it immediately. While Blazing Glory is active Melee kills while buffed increase Glory's Fire Rate by 5%."
+          ]
+        },
+        {
+          "stats": [
+            "Glory On High Augment: Glory on High kills add 6% Melee <DT_FIRE_COLOR>Heat Damage for 15s after Glory ends, using Melee ends it immediately. While Blazing Glory is active Melee kills while buffed increase Glory's Fire Rate by 6%."
+          ]
+        },
+        {
+          "stats": [
+            "Glory On High Augment: Glory on High kills add 8% Melee <DT_FIRE_COLOR>Heat Damage for 20s after Glory ends, using Melee ends it immediately. While Blazing Glory is active Melee kills while buffed increase Glory's Fire Rate by 8%."
+          ]
+        },
+        {
+          "stats": [
+            "Glory On High Augment: Glory on High kills add 10% Melee <DT_FIRE_COLOR>Heat Damage for 25s after Glory ends, using Melee ends it immediately. While Blazing Glory is active Melee kills while buffed increase Glory's Fire Rate by 10%."
+          ]
+        }
+      ],
+      "name": "Blazing Glory",
+      "polarity": "AP_POWER",
+      "rarity": "RARE",
+      "subtype": "/Lotus/Powersuits/Choir/ChoirBaseSuit",
+      "type": "WARFRAME",
+      "uniqueName": "/Lotus/Powersuits/Choir/ChoirEruptAugmentCard"
     },
     {
       "baseDrain": 6,
@@ -61884,7 +63068,6 @@
       "baseDrain": 4,
       "codexSecret": false,
       "compatName": "Archgun",
-      "excludeFromCodex": true,
       "fusionLimit": 10,
       "levelStats": [
         {
@@ -61951,78 +63134,8 @@
     },
     {
       "baseDrain": 4,
-      "codexSecret": true,
-      "compatName": "Archgun",
-      "excludeFromCodex": true,
-      "fusionLimit": 10,
-      "levelStats": [
-        {
-          "stats": [
-            "+17% <DT_FIRE_COLOR>Heat"
-          ]
-        },
-        {
-          "stats": [
-            "+34% <DT_FIRE_COLOR>Heat"
-          ]
-        },
-        {
-          "stats": [
-            "+51% <DT_FIRE_COLOR>Heat"
-          ]
-        },
-        {
-          "stats": [
-            "+68% <DT_FIRE_COLOR>Heat"
-          ]
-        },
-        {
-          "stats": [
-            "+85% <DT_FIRE_COLOR>Heat"
-          ]
-        },
-        {
-          "stats": [
-            "+102% <DT_FIRE_COLOR>Heat"
-          ]
-        },
-        {
-          "stats": [
-            "+119% <DT_FIRE_COLOR>Heat"
-          ]
-        },
-        {
-          "stats": [
-            "+136% <DT_FIRE_COLOR>Heat"
-          ]
-        },
-        {
-          "stats": [
-            "+153% <DT_FIRE_COLOR>Heat"
-          ]
-        },
-        {
-          "stats": [
-            "+170% <DT_FIRE_COLOR>Heat"
-          ]
-        },
-        {
-          "stats": [
-            "+187% <DT_FIRE_COLOR>Heat"
-          ]
-        }
-      ],
-      "name": "Primed Combustion Rounds",
-      "polarity": "AP_ATTACK",
-      "rarity": "LEGENDARY",
-      "type": "ARCH-GUN",
-      "uniqueName": "/Lotus/Upgrades/Mods/Archwing/Rifle/Expert/ArchwingWeaponFireDamageModExpert"
-    },
-    {
-      "baseDrain": 4,
       "codexSecret": false,
       "compatName": "Archgun",
-      "excludeFromCodex": true,
       "fusionLimit": 10,
       "levelStats": [
         {
@@ -62464,22 +63577,22 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_IMPACT_COLOR>Impact"
+            "+25% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
           "stats": [
-            "+30% <DT_IMPACT_COLOR>Impact"
+            "+50% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
           "stats": [
-            "+45% <DT_IMPACT_COLOR>Impact"
+            "+75% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
           "stats": [
-            "+60% <DT_IMPACT_COLOR>Impact"
+            "+100% <DT_IMPACT_COLOR>Impact"
           ]
         }
       ],
@@ -62662,22 +63775,22 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_SLASH_COLOR>Slash"
+            "+25% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
-            "+30% <DT_SLASH_COLOR>Slash"
+            "+50% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
-            "+45% <DT_SLASH_COLOR>Slash"
+            "+75% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
-            "+60% <DT_SLASH_COLOR>Slash"
+            "+100% <DT_SLASH_COLOR>Slash"
           ]
         }
       ],
@@ -62761,22 +63874,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_PUNCTURE_COLOR>Puncture"
+            "+25% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
           "stats": [
-            "+30% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_PUNCTURE_COLOR>Puncture"
+            "+50% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
@@ -62786,22 +63889,12 @@
         },
         {
           "stats": [
-            "+90% <DT_PUNCTURE_COLOR>Puncture"
+            "+100% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
           "stats": [
-            "+105% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+120% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+135% <DT_PUNCTURE_COLOR>Puncture"
+            "+125% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
@@ -62811,7 +63904,27 @@
         },
         {
           "stats": [
-            "+165% <DT_PUNCTURE_COLOR>Puncture"
+            "+175% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+200% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+225% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+250% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+275% <DT_PUNCTURE_COLOR>Puncture"
           ]
         }
       ],
@@ -63589,22 +64702,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_SLASH_COLOR>Slash"
+            "+25% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
-            "+30% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_SLASH_COLOR>Slash"
+            "+50% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
@@ -63614,22 +64717,12 @@
         },
         {
           "stats": [
-            "+90% <DT_SLASH_COLOR>Slash"
+            "+100% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
-            "+105% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+120% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+135% <DT_SLASH_COLOR>Slash"
+            "+125% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
@@ -63639,7 +64732,27 @@
         },
         {
           "stats": [
-            "+165% <DT_SLASH_COLOR>Slash"
+            "+175% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+200% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+225% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+250% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+275% <DT_SLASH_COLOR>Slash"
           ]
         }
       ],
@@ -64861,22 +65974,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_PUNCTURE_COLOR>Puncture"
+            "+25% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
           "stats": [
-            "+30% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_PUNCTURE_COLOR>Puncture"
+            "+50% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
@@ -64886,22 +65989,12 @@
         },
         {
           "stats": [
-            "+90% <DT_PUNCTURE_COLOR>Puncture"
+            "+100% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
           "stats": [
-            "+105% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+120% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+135% <DT_PUNCTURE_COLOR>Puncture"
+            "+125% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
@@ -64911,7 +66004,27 @@
         },
         {
           "stats": [
-            "+165% <DT_PUNCTURE_COLOR>Puncture"
+            "+175% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+200% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+225% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+250% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+275% <DT_PUNCTURE_COLOR>Puncture"
           ]
         }
       ],
@@ -65269,22 +66382,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_IMPACT_COLOR>Impact"
+            "+25% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
           "stats": [
-            "+30% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_IMPACT_COLOR>Impact"
+            "+50% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
@@ -65294,22 +66397,12 @@
         },
         {
           "stats": [
-            "+90% <DT_IMPACT_COLOR>Impact"
+            "+100% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
           "stats": [
-            "+105% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+120% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+135% <DT_IMPACT_COLOR>Impact"
+            "+125% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
@@ -65319,7 +66412,27 @@
         },
         {
           "stats": [
-            "+165% <DT_IMPACT_COLOR>Impact"
+            "+175% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+200% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+225% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+250% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+275% <DT_IMPACT_COLOR>Impact"
           ]
         }
       ],
@@ -65474,22 +66587,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_SLASH_COLOR>Slash"
+            "+25% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
-            "+30% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_SLASH_COLOR>Slash"
+            "+50% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
@@ -65499,22 +66602,12 @@
         },
         {
           "stats": [
-            "+90% <DT_SLASH_COLOR>Slash"
+            "+100% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
-            "+105% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+120% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+135% <DT_SLASH_COLOR>Slash"
+            "+125% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
@@ -65524,7 +66617,27 @@
         },
         {
           "stats": [
-            "+165% <DT_SLASH_COLOR>Slash"
+            "+175% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+200% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+225% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+250% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+275% <DT_SLASH_COLOR>Slash"
           ]
         }
       ],
@@ -66059,7 +67172,7 @@
           "fullName": "/Lotus/Types/Challenges/RandomizedKill"
         }
       ],
-      "baseDrain": 9,
+      "baseDrain": 0,
       "codexSecret": true,
       "fusionLimit": 0,
       "name": "Archgun Riven Mod",
@@ -66074,7 +67187,7 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_PUNCTURE_COLOR>Puncture",
-              "value": 0.0099999998
+              "value": 0.02
             }
           ]
         },
@@ -66151,7 +67264,7 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_IMPACT_COLOR>Impact",
-              "value": 0.0099999998
+              "value": 0.02
             }
           ]
         },
@@ -66173,7 +67286,7 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_SLASH_COLOR>Slash",
-              "value": 0.0099999998
+              "value": 0.02
             }
           ]
         },
@@ -76446,7 +77559,7 @@
           "fullName": "/Lotus/Types/Challenges/PlainsTimedVariety"
         }
       ],
-      "baseDrain": 9,
+      "baseDrain": 0,
       "codexSecret": true,
       "fusionLimit": 0,
       "name": "Zaw Riven Mod",
@@ -76472,7 +77585,7 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_PUNCTURE_COLOR>Puncture",
-              "value": 0.0133
+              "value": 0.02
             }
           ]
         },
@@ -76483,7 +77596,7 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_IMPACT_COLOR>Impact",
-              "value": 0.0133
+              "value": 0.02
             }
           ]
         },
@@ -76494,7 +77607,7 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_SLASH_COLOR>Slash",
-              "value": 0.0133
+              "value": 0.02
             }
           ]
         },
@@ -86862,7 +87975,7 @@
           "fullName": "/Lotus/Types/Challenges/PlainsTimedVariety"
         }
       ],
-      "baseDrain": 9,
+      "baseDrain": 0,
       "codexSecret": true,
       "fusionLimit": 0,
       "name": "Kitgun Riven Mod",
@@ -86877,7 +87990,7 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_PUNCTURE_COLOR>Puncture",
-              "value": 0.01333
+              "value": 0.02
             }
           ]
         },
@@ -86954,7 +88067,7 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_IMPACT_COLOR>Impact",
-              "value": 0.013333
+              "value": 0.02
             }
           ]
         },
@@ -86976,7 +88089,7 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_SLASH_COLOR>Slash",
-              "value": 0.013333
+              "value": 0.02
             }
           ]
         },
@@ -97271,7 +98384,7 @@
           "fullName": "/Lotus/Types/Challenges/PlainsTimedVariety"
         }
       ],
-      "baseDrain": 9,
+      "baseDrain": 0,
       "codexSecret": true,
       "fusionLimit": 0,
       "name": "Pistol Riven Mod",
@@ -97286,7 +98399,7 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_PUNCTURE_COLOR>Puncture",
-              "value": 0.01333
+              "value": 0.02
             }
           ]
         },
@@ -97363,7 +98476,7 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_IMPACT_COLOR>Impact",
-              "value": 0.013333
+              "value": 0.02
             }
           ]
         },
@@ -97385,7 +98498,7 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_SLASH_COLOR>Slash",
-              "value": 0.013333
+              "value": 0.02
             }
           ]
         },
@@ -107680,7 +108793,7 @@
           "fullName": "/Lotus/Types/Challenges/PlainsTimedVariety"
         }
       ],
-      "baseDrain": 9,
+      "baseDrain": 0,
       "codexSecret": true,
       "fusionLimit": 0,
       "name": "Rifle Riven Mod",
@@ -107695,7 +108808,7 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_PUNCTURE_COLOR>Puncture",
-              "value": 0.01333
+              "value": 0.02
             }
           ]
         },
@@ -107775,7 +108888,7 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_IMPACT_COLOR>Impact",
-              "value": 0.013333
+              "value": 0.02
             }
           ]
         },
@@ -107797,7 +108910,7 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_SLASH_COLOR>Slash",
-              "value": 0.013333
+              "value": 0.02
             }
           ]
         },
@@ -117448,7 +118561,7 @@
           "fullName": "/Lotus/Types/Challenges/PlainsTimedVariety"
         }
       ],
-      "baseDrain": 9,
+      "baseDrain": 0,
       "codexSecret": true,
       "fusionLimit": 0,
       "name": "Shotgun Riven Mod",
@@ -117463,7 +118576,7 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_PUNCTURE_COLOR>Puncture",
-              "value": 0.01333
+              "value": 0.02
             }
           ]
         },
@@ -117543,7 +118656,7 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_IMPACT_COLOR>Impact",
-              "value": 0.013333
+              "value": 0.02
             }
           ]
         },
@@ -117565,7 +118678,7 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_SLASH_COLOR>Slash",
-              "value": 0.013333
+              "value": 0.02
             }
           ]
         },
@@ -127860,7 +128973,7 @@
           "fullName": "/Lotus/Types/Challenges/PlainsTimedVariety"
         }
       ],
-      "baseDrain": 9,
+      "baseDrain": 0,
       "codexSecret": true,
       "fusionLimit": 0,
       "name": "Melee Riven Mod",
@@ -127886,10 +128999,10 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_PUNCTURE_COLOR>Puncture",
-              "value": 0.0133
+              "value": 0.02
             },
             {
-              "value": 0.066500001
+              "value": 0.1
             }
           ]
         },
@@ -127900,10 +129013,10 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_IMPACT_COLOR>Impact",
-              "value": 0.0133
+              "value": 0.02
             },
             {
-              "value": 0.066500001
+              "value": 0.1
             }
           ]
         },
@@ -127914,10 +129027,10 @@
           "upgradeValues": [
             {
               "locTag": "|val|% <DT_SLASH_COLOR>Slash",
-              "value": 0.0133
+              "value": 0.02
             },
             {
-              "value": 0.066500001
+              "value": 0.1
             }
           ]
         },
@@ -128149,8 +129262,8 @@
           ]
         },
         {
-          "prefixTag": "laci",
-          "suffixTag": "nus",
+          "prefixTag": "tori",
+          "suffixTag": "bo",
           "tag": "WeaponMeleeHeavyAttackDamageMod",
           "upgradeValues": [
             {
@@ -128160,8 +129273,8 @@
           ]
         },
         {
-          "prefixTag": "laci",
-          "suffixTag": "nus",
+          "prefixTag": "uti",
+          "suffixTag": "tia",
           "tag": "WeaponMeleeHeavyAttackChargeMod",
           "upgradeValues": [
             {
@@ -128171,8 +129284,8 @@
           ]
         },
         {
-          "prefixTag": "laci",
-          "suffixTag": "nus",
+          "prefixTag": "defi",
+          "suffixTag": "so",
           "tag": "WeaponMeleeParryAngleMod",
           "upgradeValues": [
             {
@@ -128182,8 +129295,8 @@
           ]
         },
         {
-          "prefixTag": "laci",
-          "suffixTag": "nus",
+          "prefixTag": "proci",
+          "suffixTag": "lam",
           "tag": "WeaponMeleeSlamDamageMod",
           "upgradeValues": [
             {
@@ -129178,22 +130291,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_PUNCTURE_COLOR>Puncture"
+            "+25% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
           "stats": [
-            "+30% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_PUNCTURE_COLOR>Puncture"
+            "+50% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
@@ -129203,22 +130306,12 @@
         },
         {
           "stats": [
-            "+90% <DT_PUNCTURE_COLOR>Puncture"
+            "+100% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
           "stats": [
-            "+105% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+120% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+135% <DT_PUNCTURE_COLOR>Puncture"
+            "+125% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
@@ -129228,7 +130321,27 @@
         },
         {
           "stats": [
-            "+165% <DT_PUNCTURE_COLOR>Puncture"
+            "+175% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+200% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+225% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+250% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+275% <DT_PUNCTURE_COLOR>Puncture"
           ]
         }
       ],
@@ -129927,22 +131040,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_IMPACT_COLOR>Impact"
+            "+25% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
           "stats": [
-            "+30% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_IMPACT_COLOR>Impact"
+            "+50% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
@@ -129952,22 +131055,12 @@
         },
         {
           "stats": [
-            "+90% <DT_IMPACT_COLOR>Impact"
+            "+100% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
           "stats": [
-            "+105% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+120% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+135% <DT_IMPACT_COLOR>Impact"
+            "+125% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
@@ -129977,7 +131070,27 @@
         },
         {
           "stats": [
-            "+165% <DT_IMPACT_COLOR>Impact"
+            "+175% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+200% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+225% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+250% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+275% <DT_IMPACT_COLOR>Impact"
           ]
         }
       ],
@@ -130063,22 +131176,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_SLASH_COLOR>Slash"
+            "+25% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
-            "+30% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_SLASH_COLOR>Slash"
+            "+50% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
@@ -130088,22 +131191,12 @@
         },
         {
           "stats": [
-            "+90% <DT_SLASH_COLOR>Slash"
+            "+100% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
-            "+105% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+120% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+135% <DT_SLASH_COLOR>Slash"
+            "+125% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
@@ -130113,7 +131206,27 @@
         },
         {
           "stats": [
-            "+165% <DT_SLASH_COLOR>Slash"
+            "+175% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+200% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+225% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+250% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+275% <DT_SLASH_COLOR>Slash"
           ]
         }
       ],
@@ -130765,6 +131878,174 @@
       "rarity": "RARE",
       "type": "HELMINTH CHARGER",
       "uniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/ChargerFinisherMod"
+    },
+    {
+      "baseDrain": 6,
+      "codexSecret": true,
+      "compatName": "Pistol",
+      "fusionLimit": 10,
+      "levelStats": [
+        {
+          "stats": [
+            "+20% Damage",
+            "x1.03 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+40% Damage",
+            "x1.06 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+60% Damage",
+            "x1.09 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+80% Damage",
+            "x1.12 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+100% Damage",
+            "x1.15 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+120% Damage",
+            "x1.18 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+140% Damage",
+            "x1.21 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+160% Damage",
+            "x1.24 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+180% Damage",
+            "x1.27 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+200% Damage",
+            "x1.3 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+220% Damage",
+            "x1.33 Damage to Sentients"
+          ]
+        }
+      ],
+      "modSet": "/Lotus/Upgrades/Mods/Sets/Alliance/AllianceSetMod",
+      "modSetValues": [
+        0.25,
+        0.5
+      ],
+      "name": "Kinbound Hornet Strike",
+      "polarity": "AP_UMBRA",
+      "rarity": "LEGENDARY",
+      "type": "SECONDARY",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Alliance/PistolAllianceModA"
+    },
+    {
+      "baseDrain": 6,
+      "codexSecret": true,
+      "compatName": "Pistol",
+      "fusionLimit": 10,
+      "levelStats": [
+        {
+          "stats": [
+            "+12% Fire Rate",
+            "x1.03 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+24% Fire Rate",
+            "x1.06 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+36% Fire Rate",
+            "x1.09 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+48% Fire Rate",
+            "x1.12 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+60% Fire Rate",
+            "x1.15 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+72% Fire Rate",
+            "x1.18 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+84% Fire Rate",
+            "x1.21 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+96% Fire Rate",
+            "x1.24 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+108% Fire Rate",
+            "x1.27 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+120% Fire Rate",
+            "x1.3 Damage to Sentients"
+          ]
+        },
+        {
+          "stats": [
+            "+132% Fire Rate",
+            "x1.33 Damage to Sentients"
+          ]
+        }
+      ],
+      "modSet": "/Lotus/Upgrades/Mods/Sets/Alliance/AllianceSetMod",
+      "modSetValues": [
+        0.25,
+        0.5
+      ],
+      "name": "Kinbound Gunslinger",
+      "polarity": "AP_UMBRA",
+      "rarity": "LEGENDARY",
+      "type": "SECONDARY",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Alliance/PistolAllianceModB"
     },
     {
       "baseDrain": 2,
@@ -131504,22 +132785,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_PUNCTURE_COLOR>Puncture"
+            "+25% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
           "stats": [
-            "+30% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_PUNCTURE_COLOR>Puncture"
+            "+50% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
@@ -131529,22 +132800,12 @@
         },
         {
           "stats": [
-            "+90% <DT_PUNCTURE_COLOR>Puncture"
+            "+100% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
           "stats": [
-            "+105% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+120% <DT_PUNCTURE_COLOR>Puncture"
-          ]
-        },
-        {
-          "stats": [
-            "+135% <DT_PUNCTURE_COLOR>Puncture"
+            "+125% <DT_PUNCTURE_COLOR>Puncture"
           ]
         },
         {
@@ -131554,7 +132815,27 @@
         },
         {
           "stats": [
-            "+165% <DT_PUNCTURE_COLOR>Puncture"
+            "+175% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+200% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+225% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+250% <DT_PUNCTURE_COLOR>Puncture"
+          ]
+        },
+        {
+          "stats": [
+            "+275% <DT_PUNCTURE_COLOR>Puncture"
           ]
         }
       ],
@@ -131845,22 +133126,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_IMPACT_COLOR>Impact"
+            "+25% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
           "stats": [
-            "+30% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_IMPACT_COLOR>Impact"
+            "+50% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
@@ -131870,22 +133141,12 @@
         },
         {
           "stats": [
-            "+90% <DT_IMPACT_COLOR>Impact"
+            "+100% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
           "stats": [
-            "+105% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+120% <DT_IMPACT_COLOR>Impact"
-          ]
-        },
-        {
-          "stats": [
-            "+135% <DT_IMPACT_COLOR>Impact"
+            "+125% <DT_IMPACT_COLOR>Impact"
           ]
         },
         {
@@ -131895,7 +133156,27 @@
         },
         {
           "stats": [
-            "+165% <DT_IMPACT_COLOR>Impact"
+            "+175% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+200% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+225% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+250% <DT_IMPACT_COLOR>Impact"
+          ]
+        },
+        {
+          "stats": [
+            "+275% <DT_IMPACT_COLOR>Impact"
           ]
         }
       ],
@@ -131981,22 +133262,12 @@
       "levelStats": [
         {
           "stats": [
-            "+15% <DT_SLASH_COLOR>Slash"
+            "+25% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
-            "+30% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+45% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+60% <DT_SLASH_COLOR>Slash"
+            "+50% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
@@ -132006,22 +133277,12 @@
         },
         {
           "stats": [
-            "+90% <DT_SLASH_COLOR>Slash"
+            "+100% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
           "stats": [
-            "+105% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+120% <DT_SLASH_COLOR>Slash"
-          ]
-        },
-        {
-          "stats": [
-            "+135% <DT_SLASH_COLOR>Slash"
+            "+125% <DT_SLASH_COLOR>Slash"
           ]
         },
         {
@@ -132031,7 +133292,27 @@
         },
         {
           "stats": [
-            "+165% <DT_SLASH_COLOR>Slash"
+            "+175% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+200% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+225% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+250% <DT_SLASH_COLOR>Slash"
+          ]
+        },
+        {
+          "stats": [
+            "+275% <DT_SLASH_COLOR>Slash"
           ]
         }
       ],
@@ -135236,7 +136517,7 @@
       "uniqueName": "/Lotus/Upgrades/Tau/HealthPickupGivesArmourMax"
     },
     {
-      "baseDrain": 9,
+      "baseDrain": 0,
       "codexSecret": true,
       "excludeFromCodex": true,
       "fusionLimit": 0,
@@ -135259,7 +136540,7 @@
       ]
     },
     {
-      "baseDrain": 9,
+      "baseDrain": 0,
       "codexSecret": true,
       "excludeFromCodex": true,
       "fusionLimit": 0,
@@ -135282,7 +136563,7 @@
       ]
     },
     {
-      "baseDrain": 9,
+      "baseDrain": 0,
       "codexSecret": true,
       "excludeFromCodex": true,
       "fusionLimit": 0,
@@ -135305,7 +136586,7 @@
       ]
     },
     {
-      "baseDrain": 9,
+      "baseDrain": 0,
       "codexSecret": true,
       "excludeFromCodex": true,
       "fusionLimit": 0,
@@ -135328,7 +136609,7 @@
       ]
     },
     {
-      "baseDrain": 9,
+      "baseDrain": 0,
       "codexSecret": true,
       "excludeFromCodex": true,
       "fusionLimit": 0,
@@ -135351,7 +136632,7 @@
       ]
     },
     {
-      "baseDrain": 9,
+      "baseDrain": 0,
       "codexSecret": true,
       "excludeFromCodex": true,
       "fusionLimit": 0,
@@ -135374,7 +136655,7 @@
       ]
     },
     {
-      "baseDrain": 9,
+      "baseDrain": 0,
       "codexSecret": true,
       "excludeFromCodex": true,
       "fusionLimit": 0,
@@ -135397,7 +136678,7 @@
       ]
     },
     {
-      "baseDrain": 9,
+      "baseDrain": 0,
       "codexSecret": true,
       "excludeFromCodex": true,
       "fusionLimit": 0,
@@ -135419,7 +136700,7 @@
       ]
     },
     {
-      "baseDrain": 9,
+      "baseDrain": 0,
       "codexSecret": true,
       "excludeFromCodex": true,
       "fusionLimit": 0,
@@ -135441,7 +136722,7 @@
       ]
     },
     {
-      "baseDrain": 9,
+      "baseDrain": 0,
       "codexSecret": true,
       "excludeFromCodex": true,
       "fusionLimit": 0,

@@ -301,7 +301,7 @@
       "uniqueName": "ClanNode0"
     },
     {
-      "factionIndex": 11,
+      "factionIndex": 13,
       "masteryReq": 0,
       "maxEnemyLevel": 45,
       "minEnemyLevel": 35,
@@ -1761,7 +1761,7 @@
       "name": "Brugia",
       "nodeType": 0,
       "systemIndex": 10,
-      "systemName": "Eris",
+      "systemName": "Eris Mortem",
       "uniqueName": "SolNode153"
     },
     {
@@ -1773,7 +1773,7 @@
       "name": "Kala-azar",
       "nodeType": 0,
       "systemIndex": 10,
-      "systemName": "Eris",
+      "systemName": "Eris Mortem",
       "uniqueName": "SolNode164"
     },
     {
@@ -1785,7 +1785,7 @@
       "name": "Isos",
       "nodeType": 0,
       "systemIndex": 10,
-      "systemName": "Eris",
+      "systemName": "Eris Mortem",
       "uniqueName": "SolNode162"
     },
     {
@@ -1797,7 +1797,7 @@
       "name": "Saxis",
       "nodeType": 0,
       "systemIndex": 10,
-      "systemName": "Eris",
+      "systemName": "Eris Mortem",
       "uniqueName": "SolNode171"
     },
     {
@@ -1809,7 +1809,7 @@
       "name": "Oestrus",
       "nodeType": 0,
       "systemIndex": 10,
-      "systemName": "Eris",
+      "systemName": "Eris Mortem",
       "uniqueName": "SolNode167"
     },
     {
@@ -1821,7 +1821,7 @@
       "name": "Nimus",
       "nodeType": 0,
       "systemIndex": 10,
-      "systemName": "Eris",
+      "systemName": "Eris Mortem",
       "uniqueName": "SolNode166"
     },
     {
@@ -1833,7 +1833,7 @@
       "name": "Solium",
       "nodeType": 0,
       "systemIndex": 10,
-      "systemName": "Eris",
+      "systemName": "Eris Mortem",
       "uniqueName": "SolNode173"
     },
     {
@@ -1845,7 +1845,7 @@
       "name": "Akkad",
       "nodeType": 4,
       "systemIndex": 10,
-      "systemName": "Eris",
+      "systemName": "Eris Mortem",
       "uniqueName": "ClanNode18"
     },
     {
@@ -1857,7 +1857,7 @@
       "name": "Xini",
       "nodeType": 0,
       "systemIndex": 10,
-      "systemName": "Eris",
+      "systemName": "Eris Mortem",
       "uniqueName": "SolNode172"
     },
     {
@@ -1869,7 +1869,7 @@
       "name": "Zabala",
       "nodeType": 4,
       "systemIndex": 10,
-      "systemName": "Eris",
+      "systemName": "Eris Mortem",
       "uniqueName": "ClanNode19"
     },
     {
@@ -1881,7 +1881,7 @@
       "name": "Naeglar",
       "nodeType": 0,
       "systemIndex": 10,
-      "systemName": "Eris",
+      "systemName": "Eris Mortem",
       "uniqueName": "SolNode175"
     },
     {
@@ -2989,7 +2989,7 @@
       "uniqueName": "SolNode235"
     },
     {
-      "factionIndex": 10,
+      "factionIndex": 12,
       "masteryReq": 0,
       "maxEnemyLevel": 20,
       "minEnemyLevel": 20,
@@ -3001,7 +3001,7 @@
       "uniqueName": "SolNode236"
     },
     {
-      "factionIndex": 10,
+      "factionIndex": 12,
       "masteryReq": 0,
       "maxEnemyLevel": 20,
       "minEnemyLevel": 20,
@@ -3227,6 +3227,150 @@
       "systemIndex": 24,
       "systemName": "Dark Refractory, Deimos",
       "uniqueName": "SolNode257"
+    },
+    {
+      "factionIndex": 11,
+      "masteryReq": 0,
+      "maxEnemyLevel": 75,
+      "minEnemyLevel": 70,
+      "missionIndex": 0,
+      "name": "ASSASSINATION",
+      "nodeType": 0,
+      "systemIndex": 25,
+      "systemName": "FORNAX",
+      "uniqueName": "TauNode102"
+    },
+    {
+      "factionIndex": 11,
+      "masteryReq": 0,
+      "maxEnemyLevel": 75,
+      "minEnemyLevel": 70,
+      "missionIndex": 35,
+      "name": "VOID CASCADE",
+      "nodeType": 0,
+      "systemIndex": 25,
+      "systemName": "FORNAX",
+      "uniqueName": "TauNode104"
+    },
+    {
+      "factionIndex": 11,
+      "masteryReq": 0,
+      "maxEnemyLevel": 75,
+      "minEnemyLevel": 70,
+      "missionIndex": 49,
+      "name": "Mayhem",
+      "nodeType": 0,
+      "systemIndex": 25,
+      "systemName": "FORNAX",
+      "uniqueName": "TauNode112"
+    },
+    {
+      "factionIndex": 11,
+      "masteryReq": 0,
+      "maxEnemyLevel": 75,
+      "minEnemyLevel": 70,
+      "missionIndex": 2,
+      "name": "SURVIVAL",
+      "nodeType": 0,
+      "systemIndex": 25,
+      "systemName": "FORNAX",
+      "uniqueName": "TauNode124"
+    },
+    {
+      "factionIndex": 11,
+      "masteryReq": 0,
+      "maxEnemyLevel": 75,
+      "minEnemyLevel": 70,
+      "missionIndex": 7,
+      "name": "SPY",
+      "nodeType": 0,
+      "systemIndex": 25,
+      "systemName": "FORNAX",
+      "uniqueName": "TauNode122"
+    },
+    {
+      "factionIndex": 11,
+      "masteryReq": 0,
+      "maxEnemyLevel": 75,
+      "minEnemyLevel": 70,
+      "missionIndex": 47,
+      "name": "Racket",
+      "nodeType": 0,
+      "systemIndex": 25,
+      "systemName": "FORNAX",
+      "uniqueName": "TauNode120"
+    },
+    {
+      "factionIndex": 10,
+      "masteryReq": 0,
+      "maxEnemyLevel": 75,
+      "minEnemyLevel": 70,
+      "missionIndex": 1,
+      "name": "Olivine",
+      "nodeType": 0,
+      "systemIndex": 26,
+      "systemName": "Perita",
+      "uniqueName": "TauNode151"
+    },
+    {
+      "factionIndex": 10,
+      "masteryReq": 0,
+      "maxEnemyLevel": 75,
+      "minEnemyLevel": 70,
+      "missionIndex": 2,
+      "name": "Ooid",
+      "nodeType": 0,
+      "systemIndex": 26,
+      "systemName": "Perita",
+      "uniqueName": "TauNode152"
+    },
+    {
+      "factionIndex": 10,
+      "masteryReq": 0,
+      "maxEnemyLevel": 75,
+      "minEnemyLevel": 70,
+      "missionIndex": 0,
+      "name": "Garnet",
+      "nodeType": 0,
+      "systemIndex": 26,
+      "systemName": "Perita",
+      "uniqueName": "TauNode153"
+    },
+    {
+      "factionIndex": 10,
+      "masteryReq": 0,
+      "maxEnemyLevel": 75,
+      "minEnemyLevel": 70,
+      "missionIndex": 9,
+      "name": "Silica",
+      "nodeType": 0,
+      "systemIndex": 26,
+      "systemName": "Perita",
+      "uniqueName": "TauNode154"
+    },
+    {
+      "factionIndex": 10,
+      "masteryReq": 0,
+      "maxEnemyLevel": 75,
+      "minEnemyLevel": 70,
+      "missionIndex": 8,
+      "name": "Coral ",
+      "nodeType": 0,
+      "systemIndex": 26,
+      "systemName": "Perita",
+      "uniqueName": "TauNode155"
+    },
+    {
+      "factionIndex": 10,
+      "masteryReq": 0,
+      "maxEnemyLevel": 75,
+      "minEnemyLevel": 70,
+      "missionIndex": 48,
+      "name": "Basalt",
+      "nodeType": 0,
+      "systemIndex": 26,
+      "systemName": "Perita",
+      "uniqueName": "TauNode156"
     }
   ]
 }

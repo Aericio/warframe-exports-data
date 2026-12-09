@@ -201,6 +201,12 @@
     {
       "codexSecret": false,
       "description": "Consumed in the fusion process to power up existing Mods.",
+      "fusionPoints": 5000,
+      "uniqueName": "/Lotus/Upgrades/Mods/FusionBundles/MPVLegendsSplitPackFusionBundle"
+    },
+    {
+      "codexSecret": false,
+      "description": "Consumed in the fusion process to power up existing Mods.",
       "fusionPoints": 10000,
       "uniqueName": "/Lotus/Upgrades/Mods/FusionBundles/MPVSinglePackFusionBundle"
     },

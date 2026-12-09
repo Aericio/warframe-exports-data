@@ -1164,7 +1164,7 @@
     {
       "codexSecret": true,
       "description": "Splices the genes in your pet Kubrow to change the color of its fur.",
-      "name": "Eris Black",
+      "name": "Eris Mortem Black",
       "uniqueName": "/Lotus/Types/Game/KubrowPet/Colors/KubrowPetColorMidI"
     },
     {
@@ -2180,8 +2180,8 @@
     },
     {
       "codexSecret": false,
-      "description": "Awarded for completing The Steel Path: Eris.",
-      "name": "The Steel Path: Eris",
+      "description": "Awarded for completing The Steel Path: Eris Mortem.",
+      "name": "The Steel Path: Eris Mortem",
       "uniqueName": "/Lotus/Types/Items/Emotes/HardmodeErisEmote"
     },
     {
@@ -2354,6 +2354,12 @@
       "uniqueName": "/Lotus/Types/Items/Emotes/LNY2026HorseEmote"
     },
     {
+      "codexSecret": true,
+      "description": "Evoke the Ram’s forthright and determined spirit with this Lunar Renewal flourish.",
+      "name": "Dancing Ram Emote",
+      "uniqueName": "/Lotus/Types/Items/Emotes/LNY2027RamEmote"
+    },
+    {
       "codexSecret": false,
       "description": "Two halves make a whole. Perform this emote with another Tenno's Right Hand of Eros to form a heart.",
       "name": "Left Hand of Eros",
@@ -2376,6 +2382,13 @@
       "description": "Switch between Excalibur and Arthur's Gemini Skin with the Arthur Gemini Emote, even during missions.",
       "name": "Arthur Gemini Emote",
       "uniqueName": "/Lotus/Types/Items/Emotes/LegendaryArthurEmote"
+    },
+    {
+      "codexSecret": false,
+      "description": "Dynamically switch between Brysko's Warframe and Chimera appearance with this emote at any time, even during missions.",
+      "excludeFromCodex": true,
+      "name": "Brysko Chimera Emote",
+      "uniqueName": "/Lotus/Types/Items/Emotes/LegendaryBryskoEmote"
     },
     {
       "codexSecret": false,
@@ -2477,6 +2490,12 @@
       "description": "A display of finesse with the Parazon.",
       "name": "Parazon",
       "uniqueName": "/Lotus/Types/Items/Emotes/ParazonEmote"
+    },
+    {
+      "codexSecret": false,
+      "description": "Loaded or broke, show off either way with this nonchalant emote.",
+      "name": "Plat Flip Emote",
+      "uniqueName": "/Lotus/Types/Items/Emotes/PlatFlipEmote"
     },
     {
       "codexSecret": false,
@@ -2711,6 +2730,13 @@
       "excludeFromCodex": true,
       "name": "Head Cracker Honoria",
       "uniqueName": "/Lotus/Types/Items/Titles/RoatheTitles/FrumentariusTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Clarion of Hope Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/RoatheTitles/NezhaTitle"
     },
     {
       "codexSecret": false,
@@ -3149,6 +3175,13 @@
       "codexSecret": false,
       "description": "An Honoria for your profile.",
       "excludeFromCodex": true,
+      "name": "The Last 'Frame of Fornax Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/BryskoTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
       "name": "Supreme Operative Honoria",
       "uniqueName": "/Lotus/Types/Items/Titles/CaliburChicksHighScoreTitle"
     },
@@ -3165,6 +3198,13 @@
       "excludeFromCodex": true,
       "name": "Honoria",
       "uniqueName": "/Lotus/Types/Items/Titles/CitrinePrimeTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/CleavingGlaiveRank5Title"
     },
     {
       "codexSecret": false,
@@ -3228,6 +3268,27 @@
       "excludeFromCodex": true,
       "name": "Honoria",
       "uniqueName": "/Lotus/Types/Items/Titles/CompleteETAMaxTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/CompleteJeldrinZoffFornaxAssassinateTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/CompletePeritaThumperAssassinateTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Hey Kiddo Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/CompleteTauQuestTitle"
     },
     {
       "codexSecret": false,
@@ -3324,6 +3385,34 @@
       "codexSecret": false,
       "description": "An Honoria for your profile.",
       "excludeFromCodex": true,
+      "name": "Detective Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/DetectiveModeAllTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Tau's Constable Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/DetectiveModeCasinoTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Hawkshaw Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/DetectiveModeDocksTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Gumshoe Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/DetectiveModeJunkyardTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
       "name": "Honoria",
       "uniqueName": "/Lotus/Types/Items/Titles/DeveloperTitle"
     },
@@ -3401,6 +3490,13 @@
       "codexSecret": false,
       "description": "An Honoria for your profile.",
       "excludeFromCodex": true,
+      "name": "Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/FornaxRank5Title"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
       "name": "Disciple Founder Honoria",
       "uniqueName": "/Lotus/Types/Items/Titles/FounderLvl1Title"
     },
@@ -3431,6 +3527,13 @@
       "excludeFromCodex": true,
       "name": "Death from Above Honoria",
       "uniqueName": "/Lotus/Types/Items/Titles/FromOnHighTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Perita's Entomologist Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/GlaiveBugsTitle"
     },
     {
       "codexSecret": false,
@@ -3478,6 +3581,20 @@
       "codexSecret": false,
       "description": "An Honoria for your profile.",
       "excludeFromCodex": true,
+      "name": "Clocked In Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/HaulersTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/Help100RacketTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
       "name": "Honoria",
       "uniqueName": "/Lotus/Types/Items/Titles/HotwiredTitle"
     },
@@ -3487,6 +3604,13 @@
       "excludeFromCodex": true,
       "name": "Honoria",
       "uniqueName": "/Lotus/Types/Items/Titles/HunhullsKillerTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/HunraEnforcersKillerTitle"
     },
     {
       "codexSecret": false,
@@ -3562,6 +3686,13 @@
       "codexSecret": false,
       "description": "An Honoria for your profile.",
       "excludeFromCodex": true,
+      "name": "The Seven Crimes Of Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/KullervoPrimeTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
       "name": "Honoria",
       "uniqueName": "/Lotus/Types/Items/Titles/KuvaMasteryTitle"
     },
@@ -3577,7 +3708,28 @@
       "description": "An Honoria for your profile.",
       "excludeFromCodex": true,
       "name": "Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/LoseMillionChipsPortauTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/LoseMillionChipsRouletteTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Honoria",
       "uniqueName": "/Lotus/Types/Items/Titles/LotusEatersTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Larynde's Front Row Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/LoungeTitle"
     },
     {
       "codexSecret": false,
@@ -3683,6 +3835,13 @@
       "excludeFromCodex": true,
       "name": "Honoria",
       "uniqueName": "/Lotus/Types/Items/Titles/MaxedRailjackTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/MayhemMillionDamageTitle"
     },
     {
       "codexSecret": false,
@@ -3913,6 +4072,20 @@
       "description": "An Honoria for your profile.",
       "excludeFromCodex": true,
       "name": "Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/RomanceLaryndeTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Amn-orlin Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/RustgardenTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Honoria",
       "uniqueName": "/Lotus/Types/Items/Titles/SecondDreamTitle"
     },
     {
@@ -4102,6 +4275,20 @@
       "excludeFromCodex": true,
       "name": "Honoria",
       "uniqueName": "/Lotus/Types/Items/Titles/VorHardModeTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/WinMillionChipsPortauTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
+      "name": "Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/WinMillionChipsRouletteTitle"
     },
     {
       "codexSecret": false,
@@ -7620,6 +7807,18 @@
       "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/Primes/ImageKhoraPrimeDark"
     },
     {
+      "codexSecret": true,
+      "description": "A glyph depicting Kullervo Prime on a bright background.",
+      "name": "Kullervo Prime Glyph - Bright",
+      "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/Primes/ImageKullervoPrimeBright"
+    },
+    {
+      "codexSecret": true,
+      "description": "A glyph depicting Kullervo Prime on a dark background.",
+      "name": "Kullervo Prime Glyph - Dark",
+      "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/Primes/ImageKullervoPrimeDark"
+    },
+    {
       "codexSecret": false,
       "description": "A glyph depicting Lavos Prime on a bright background.",
       "name": "Lavos Prime Glyph - Bright",
@@ -8095,6 +8294,30 @@
     },
     {
       "codexSecret": true,
+      "description": "A glyph depicting Brysko Quarryhunter on a bright background.",
+      "name": "Brysko Quarryhunter Glyph - Bright",
+      "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageBryskoAltBright"
+    },
+    {
+      "codexSecret": true,
+      "description": "A glyph depicting Brysko Quarryhunter on a dark background.",
+      "name": "Brysko Quarryhunter Glyph - Dark",
+      "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageBryskoAltDark"
+    },
+    {
+      "codexSecret": true,
+      "description": "A glyph depicting Brysko on a bright background.",
+      "name": "Brysko Glyph - Bright",
+      "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageBryskoBright"
+    },
+    {
+      "codexSecret": true,
+      "description": "A glyph depicting Brysko on a dark background.",
+      "name": "Brysko Glyph - Dark",
+      "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageBryskoDark"
+    },
+    {
+      "codexSecret": true,
       "description": "A glyph depicting Caliban Cranion on a bright background.",
       "name": "Caliban Cranion Glyph - Bright",
       "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageCalibanAltBright"
@@ -8345,6 +8568,12 @@
       "description": "A glyph depicting Koumei on a dark background.",
       "name": "Koumei Glyph - Dark",
       "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageKoumeiDark"
+    },
+    {
+      "codexSecret": true,
+      "description": "A glyph depicting Koumei Enshoujo.",
+      "name": "Koumei Enshoujo Glyph",
+      "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageKoumeiDeluxe"
     },
     {
       "codexSecret": true,
@@ -10263,6 +10492,18 @@
       "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageLavosAction"
     },
     {
+      "codexSecret": false,
+      "description": "Potoo says hi!",
+      "name": "Legendary Elof Glyph II",
+      "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageLegendaryGlyphElof"
+    },
+    {
+      "codexSecret": false,
+      "description": "Resilience derived from mastery, bravest among many.",
+      "name": "Legendary jqmac Glyph",
+      "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageLegendaryGlyphJqmac"
+    },
+    {
       "codexSecret": true,
       "description": "A glyph representing a feat of strength by community artist Carl Tabora.",
       "name": "Lettie Accolade Glyph",
@@ -10881,6 +11122,18 @@
     },
     {
       "codexSecret": true,
+      "description": "A glyph created for Star Days by Community Artist __seraph000.",
+      "name": "Star Days Jeldrin Glyph",
+      "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageStarDaysJeldrinGlyph"
+    },
+    {
+      "codexSecret": true,
+      "description": "A glyph created for Star Days by Community Artist __seraph000.",
+      "name": "Star Days Larynde Glyph",
+      "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageStarDaysLaryndeGlyph"
+    },
+    {
+      "codexSecret": true,
       "description": "A glyph created for Star Days by Community Artist DarikaArt.",
       "name": "Star Days Lyon Glyph",
       "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageStarDaysLyonGlyph"
@@ -10902,6 +11155,12 @@
       "description": "A glyph created for Star Days by Community Artist DarikaArt.",
       "name": "Star Days Marie Glyph",
       "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageStarDaysStarDaysMarieGlyph"
+    },
+    {
+      "codexSecret": true,
+      "description": "A glyph created for Star Days by Community Artist __seraph000.",
+      "name": "Star Days Zoff Glyph",
+      "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageStarDaysZoffGlyph"
     },
     {
       "codexSecret": true,
@@ -10960,9 +11219,21 @@
     },
     {
       "codexSecret": true,
+      "description": "A glyph depicting Albrecht with a festive look, created by Minthedraws.",
+      "name": "Community Tennobaum Albrecht Glyph",
+      "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageTennobaumAlbrechtGlyph"
+    },
+    {
+      "codexSecret": true,
       "description": "A Glyph depicting Aoi levitating snowballs, created by alcyonsa.",
       "name": "Community Tennobaum Aoi Glyph",
       "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageTennobaumAoi"
+    },
+    {
+      "codexSecret": true,
+      "description": "A glyph depicting Brysko enjoying a candy cane, created by Minthedraws.",
+      "name": "Community Tennobaum Brysko Glyph",
+      "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageTennobaumBryskoGlyph"
     },
     {
       "codexSecret": true,
@@ -10972,9 +11243,27 @@
     },
     {
       "codexSecret": true,
+      "description": "A glyph depicting a decorated Forma cookie, created by Minthedraws.",
+      "name": "Community Tennobaum Forma Cookie Glyph",
+      "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageTennobaumFormaGlyph"
+    },
+    {
+      "codexSecret": true,
+      "description": "A glyph depicting a companion themed gift, created by Minthedraws.",
+      "name": "Community Tennobaum Gift Glyph",
+      "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageTennobaumGiftGlyph"
+    },
+    {
+      "codexSecret": true,
       "description": "A Glyph depicting Jade making a snow angel, created by alcyonsa.",
       "name": "Community Tennobaum Jade Glyph",
       "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageTennobaumJade"
+    },
+    {
+      "codexSecret": true,
+      "description": "A glyph depicting Larynde in a festive outfit, created by Minthedraws.",
+      "name": "Community Tennobaum Larynde Glyph",
+      "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageTennobaumLaryndeGlyph"
     },
     {
       "codexSecret": true,
@@ -14330,6 +14619,12 @@
       "description": "A glyph for your profile celebrating the Year of the Horse.",
       "name": "Bingwu Glyph",
       "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/LNY2026HorseGlyph"
+    },
+    {
+      "codexSecret": true,
+      "description": "A glyph for your profile celebrating the Year of the Ram.",
+      "name": "Dingwei Glyph",
+      "uniqueName": "/Lotus/Types/StoreItems/AvatarImages/LNY2027RamGlyph"
     },
     {
       "codexSecret": false,
@@ -35276,6 +35571,13 @@
       "uniqueName": "/Lotus/Types/StoreItems/SuitCustomizations/NinjaColourPickerItem"
     },
     {
+      "codexSecret": false,
+      "description": "Unlocks the ability to tint the white sclera of the Drifter and Operator’s eyes.",
+      "excludeFromCodex": true,
+      "name": "Sclera Tint Eyedrops",
+      "uniqueName": "/Lotus/Types/StoreItems/SuitCustomizations/OperatorScleraTinter"
+    },
+    {
       "codexSecret": true,
       "description": "This item lets you use Lavos' agile animation set with any Warframe of your choosing.",
       "excludeFromCodex": true,
@@ -35408,6 +35710,20 @@
       "excludeFromCodex": true,
       "name": "Xaku Noble Animation Set",
       "uniqueName": "/Lotus/Upgrades/Skins/BrokenFrame/UnlockBrokenFrameNoble"
+    },
+    {
+      "codexSecret": true,
+      "description": "This item lets you use Brysko's agile animation set with any Warframe of your choosing.",
+      "excludeFromCodex": true,
+      "name": "Brysko Agile Animation Set",
+      "uniqueName": "/Lotus/Upgrades/Skins/Brysko/UnlockBryskoAgile"
+    },
+    {
+      "codexSecret": true,
+      "description": "This item lets you use Brysko's noble animation set with any Warframe of your choosing.",
+      "excludeFromCodex": true,
+      "name": "Brysko Noble Animation Set",
+      "uniqueName": "/Lotus/Upgrades/Skins/Brysko/UnlockBryskoNoble"
     },
     {
       "codexSecret": true,
@@ -35834,6 +36150,12 @@
       "excludeFromCodex": true,
       "name": "Skaut Skin",
       "uniqueName": "/Lotus/Upgrades/Skins/Liset/GrineerShip/LisetGrineerShipDefault"
+    },
+    {
+      "codexSecret": false,
+      "description": "Originally an Orokin era Grineer transport, this skin for the Skaut is unblemished by war - thus far.",
+      "name": "Skaut Prime Skin",
+      "uniqueName": "/Lotus/Upgrades/Skins/Liset/GrineerShip/LisetGrineerShipPrimeSkin"
     },
     {
       "codexSecret": false,

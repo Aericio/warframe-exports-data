@@ -27,6 +27,19 @@
       "uniqueName": "/Lotus/Powersuits/Khora/Kavat/KhoraKavatPowerSuit"
     },
     {
+      "armor": 500,
+      "codexSecret": false,
+      "description": "Brysko rescued her from the trash heap where Entrati had consigned her; a fellow experiment, discarded and left for dead. Laika knows who saved her, and her Stena-Zix claws will tear through anything to protect him.",
+      "excludeFromCodex": true,
+      "health": 750,
+      "name": "Laika",
+      "power": 100,
+      "productCategory": "SpecialItems",
+      "shield": 275,
+      "stamina": 8,
+      "uniqueName": "/Lotus/Powersuits/Brysko/Hound/BryskoHoundSuit"
+    },
+    {
       "armor": 80,
       "codexSecret": false,
       "description": "With 'Assault Mode' and 'Crowd Dispersion' as default Precepts, Wyrm is a highly offensive Sentinel. Wyrm also comes with a laser rifle.",
