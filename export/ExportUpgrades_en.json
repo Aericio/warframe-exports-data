@@ -16705,7 +16705,7 @@
           ]
         }
       ],
-      "name": "Caustic Ravage",
+      "name": "Caustic Ruinate",
       "polarity": "AP_ATTACK",
       "rarity": "RARE",
       "type": "PRIMARY",
@@ -21685,7 +21685,7 @@
           ]
         }
       ],
-      "name": "Caustic Furor",
+      "name": "Caustic Bloodlust",
       "polarity": "AP_ATTACK",
       "rarity": "RARE",
       "type": "MELEE",
@@ -27964,7 +27964,7 @@
           ]
         }
       ],
-      "name": "Caustic Trigger",
+      "name": "Caustic Induction",
       "polarity": "AP_ATTACK",
       "rarity": "RARE",
       "type": "PRIMARY",
@@ -36477,7 +36477,7 @@
           ]
         }
       ],
-      "name": "Caustic Scope",
+      "name": "Caustic Fortuity",
       "polarity": "AP_ATTACK",
       "rarity": "RARE",
       "type": "SECONDARY",
@@ -42079,7 +42079,7 @@
           ]
         }
       ],
-      "name": "Caustic Reach",
+      "name": "Caustic Span",
       "polarity": "AP_ATTACK",
       "rarity": "RARE",
       "type": "MELEE",
@@ -47751,7 +47751,7 @@
           ]
         }
       ],
-      "name": "Caustic Ammo Chain",
+      "name": "Caustic Barillet",
       "polarity": "AP_ATTACK",
       "rarity": "RARE",
       "type": "ARCH-GUN",
@@ -48956,7 +48956,7 @@
           ]
         }
       ],
-      "name": "Caustic Edge",
+      "name": "Caustic Severity",
       "polarity": "AP_ATTACK",
       "rarity": "RARE",
       "type": "ARCH-MELEE",

@@ -4161,6 +4161,13 @@
       "codexSecret": false,
       "description": "An Honoria for your profile.",
       "excludeFromCodex": true,
+      "name": "By Tenno, For Tenno Honoria",
+      "uniqueName": "/Lotus/Types/Items/Titles/TennoGenTitle"
+    },
+    {
+      "codexSecret": false,
+      "description": "An Honoria for your profile.",
+      "excludeFromCodex": true,
       "name": "Was Never Here Honoria",
       "uniqueName": "/Lotus/Types/Items/Titles/TheCameraAdds100Title"
     },

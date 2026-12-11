@@ -7028,7 +7028,6 @@
     {
       "codexSecret": false,
       "description": "Unlocks this scene for use in Captura Mode, accessed through the Warframe Appearance tab in the Arsenal.",
-      "excludeFromCodex": true,
       "name": "Thumper Graveyard Scene",
       "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
       "uniqueName": "/Lotus/Types/Items/PhotoBooth/TauHM/PhotoboothHMPeritaBoss"
@@ -7036,7 +7035,6 @@
     {
       "codexSecret": false,
       "description": "Unlocks this scene for use in Captura Mode, accessed through the Warframe Appearance tab in the Arsenal.",
-      "excludeFromCodex": true,
       "name": "Wartorn Perita Scene",
       "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
       "uniqueName": "/Lotus/Types/Items/PhotoBooth/TauHM/PhotoboothHMPeritaCannon"
@@ -7044,7 +7042,6 @@
     {
       "codexSecret": false,
       "description": "Unlocks this scene for use in Captura Mode, accessed through the Warframe Appearance tab in the Arsenal.",
-      "excludeFromCodex": true,
       "name": "Keepers of the Old Ways Scene",
       "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
       "uniqueName": "/Lotus/Types/Items/PhotoBooth/TauHM/PhotoboothHMPeritaHub"
@@ -7052,7 +7049,6 @@
     {
       "codexSecret": false,
       "description": "Unlocks this scene for use in Captura Mode, accessed through the Warframe Appearance tab in the Arsenal.",
-      "excludeFromCodex": true,
       "name": "Oasis of Hope Scene",
       "parentName": "/Lotus/Types/Items/MiscItems/PhotoboothTile",
       "uniqueName": "/Lotus/Types/Items/PhotoBooth/TauHM/PhotoboothPeritaHMFlora"

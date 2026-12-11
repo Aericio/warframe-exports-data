@@ -34056,7 +34056,7 @@
         {
           "itemCount": 1,
           "rarity": "COMMON",
-          "rewardName": "/Lotus/StoreItems/Types/Sentinels/SentinelPowersuits/PrimeCarrierPowerSuit",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/SentinelRecipes/PrimeCarrierSentinelBlueprint",
           "tier": 0
         },
         {
@@ -34100,7 +34100,7 @@
         {
           "itemCount": 1,
           "rarity": "COMMON",
-          "rewardName": "/Lotus/StoreItems/Types/Sentinels/SentinelPowersuits/PrimeCarrierPowerSuit",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/SentinelRecipes/PrimeCarrierSentinelBlueprint",
           "tier": 0
         },
         {
@@ -34144,7 +34144,7 @@
         {
           "itemCount": 1,
           "rarity": "COMMON",
-          "rewardName": "/Lotus/StoreItems/Types/Sentinels/SentinelPowersuits/PrimeCarrierPowerSuit",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/SentinelRecipes/PrimeCarrierSentinelBlueprint",
           "tier": 0
         },
         {
@@ -34188,7 +34188,7 @@
         {
           "itemCount": 1,
           "rarity": "COMMON",
-          "rewardName": "/Lotus/StoreItems/Types/Sentinels/SentinelPowersuits/PrimeCarrierPowerSuit",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/SentinelRecipes/PrimeCarrierSentinelBlueprint",
           "tier": 0
         },
         {
@@ -78936,7 +78936,7 @@
         {
           "itemCount": 1,
           "rarity": "COMMON",
-          "rewardName": "/Lotus/StoreItems/Types/Sentinels/SentinelPowersuits/PrimeWyrmPowerSuit",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/SentinelRecipes/PrimeWyrmSentinelBlueprint",
           "tier": 0
         },
         {
@@ -78980,7 +78980,7 @@
         {
           "itemCount": 1,
           "rarity": "COMMON",
-          "rewardName": "/Lotus/StoreItems/Types/Sentinels/SentinelPowersuits/PrimeWyrmPowerSuit",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/SentinelRecipes/PrimeWyrmSentinelBlueprint",
           "tier": 0
         },
         {
@@ -79024,7 +79024,7 @@
         {
           "itemCount": 1,
           "rarity": "COMMON",
-          "rewardName": "/Lotus/StoreItems/Types/Sentinels/SentinelPowersuits/PrimeWyrmPowerSuit",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/SentinelRecipes/PrimeWyrmSentinelBlueprint",
           "tier": 0
         },
         {
@@ -79068,7 +79068,7 @@
         {
           "itemCount": 1,
           "rarity": "COMMON",
-          "rewardName": "/Lotus/StoreItems/Types/Sentinels/SentinelPowersuits/PrimeWyrmPowerSuit",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/SentinelRecipes/PrimeWyrmSentinelBlueprint",
           "tier": 0
         },
         {
@@ -91399,6 +91399,182 @@
         }
       ],
       "uniqueName": "/Lotus/Types/Game/Projections/T2VoidProjectionLavosPrimeABronze"
+    },
+    {
+      "codexSecret": false,
+      "description": "An artifact containing Orokin secrets. It can only be opened through the power of the Void.",
+      "name": "Meso V21 Relic",
+      "relicRewards": [
+        {
+          "itemCount": 1,
+          "rarity": "RARE",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/WeaponParts/VitricaPrimeHandle",
+          "tier": 0
+        },
+        {
+          "itemCount": 1,
+          "rarity": "UNCOMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/WeaponParts/KompressaPrimeReceiver",
+          "tier": 0
+        },
+        {
+          "itemCount": 2,
+          "rarity": "UNCOMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Components/FormaBlueprint",
+          "tier": 0
+        },
+        {
+          "itemCount": 1,
+          "rarity": "COMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/WeaponParts/KestrelPrimeBlade",
+          "tier": 0
+        },
+        {
+          "itemCount": 1,
+          "rarity": "COMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/WeaponParts/PrimeBowUpperLimb",
+          "tier": 0
+        },
+        {
+          "itemCount": 1,
+          "rarity": "COMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/LexPrimeBlueprint",
+          "tier": 0
+        }
+      ],
+      "uniqueName": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeESilver"
+    },
+    {
+      "codexSecret": false,
+      "description": "An artifact containing Orokin secrets. It can only be opened through the power of the Void.",
+      "name": "Meso V21 Relic",
+      "relicRewards": [
+        {
+          "itemCount": 1,
+          "rarity": "RARE",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/WeaponParts/VitricaPrimeHandle",
+          "tier": 0
+        },
+        {
+          "itemCount": 1,
+          "rarity": "UNCOMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/WeaponParts/KompressaPrimeReceiver",
+          "tier": 0
+        },
+        {
+          "itemCount": 2,
+          "rarity": "UNCOMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Components/FormaBlueprint",
+          "tier": 0
+        },
+        {
+          "itemCount": 1,
+          "rarity": "COMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/WeaponParts/KestrelPrimeBlade",
+          "tier": 0
+        },
+        {
+          "itemCount": 1,
+          "rarity": "COMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/WeaponParts/PrimeBowUpperLimb",
+          "tier": 0
+        },
+        {
+          "itemCount": 1,
+          "rarity": "COMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/LexPrimeBlueprint",
+          "tier": 0
+        }
+      ],
+      "uniqueName": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeEGold"
+    },
+    {
+      "codexSecret": false,
+      "description": "An artifact containing Orokin secrets. It can only be opened through the power of the Void.",
+      "name": "Meso V21 Relic",
+      "relicRewards": [
+        {
+          "itemCount": 1,
+          "rarity": "RARE",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/WeaponParts/VitricaPrimeHandle",
+          "tier": 0
+        },
+        {
+          "itemCount": 1,
+          "rarity": "UNCOMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/WeaponParts/KompressaPrimeReceiver",
+          "tier": 0
+        },
+        {
+          "itemCount": 2,
+          "rarity": "UNCOMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Components/FormaBlueprint",
+          "tier": 0
+        },
+        {
+          "itemCount": 1,
+          "rarity": "COMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/WeaponParts/KestrelPrimeBlade",
+          "tier": 0
+        },
+        {
+          "itemCount": 1,
+          "rarity": "COMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/WeaponParts/PrimeBowUpperLimb",
+          "tier": 0
+        },
+        {
+          "itemCount": 1,
+          "rarity": "COMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/LexPrimeBlueprint",
+          "tier": 0
+        }
+      ],
+      "uniqueName": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeEPlatinum"
+    },
+    {
+      "codexSecret": false,
+      "description": "An artifact containing Orokin secrets. It can only be opened through the power of the Void.",
+      "name": "Meso V21 Relic",
+      "relicRewards": [
+        {
+          "itemCount": 1,
+          "rarity": "RARE",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/WeaponParts/VitricaPrimeHandle",
+          "tier": 0
+        },
+        {
+          "itemCount": 1,
+          "rarity": "UNCOMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/WeaponParts/KompressaPrimeReceiver",
+          "tier": 0
+        },
+        {
+          "itemCount": 2,
+          "rarity": "UNCOMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Components/FormaBlueprint",
+          "tier": 0
+        },
+        {
+          "itemCount": 1,
+          "rarity": "COMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/WeaponParts/KestrelPrimeBlade",
+          "tier": 0
+        },
+        {
+          "itemCount": 1,
+          "rarity": "COMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/WeaponParts/PrimeBowUpperLimb",
+          "tier": 0
+        },
+        {
+          "itemCount": 1,
+          "rarity": "COMMON",
+          "rewardName": "/Lotus/StoreItems/Types/Recipes/Weapons/LexPrimeBlueprint",
+          "tier": 0
+        }
+      ],
+      "uniqueName": "/Lotus/Types/Game/Projections/T2VoidProjectionKullervoPrimeEBronze"
     },
     {
       "codexSecret": false,
@@ -147845,7 +148021,6 @@
     },
     {
       "codexSecret": true,
-      "excludeFromCodex": true,
       "levelStats": [
         {
           "stats": [
@@ -148578,7 +148753,6 @@
     },
     {
       "codexSecret": true,
-      "excludeFromCodex": true,
       "levelStats": [
         {
           "stats": [
@@ -150818,7 +150992,6 @@
     },
     {
       "codexSecret": true,
-      "excludeFromCodex": true,
       "levelStats": [
         {
           "stats": [
