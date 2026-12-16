@@ -3237,7 +3237,7 @@
       "name": "ASSASSINATION",
       "nodeType": 0,
       "systemIndex": 25,
-      "systemName": "FORNAX",
+      "systemName": "Fornax",
       "uniqueName": "TauNode102"
     },
     {
@@ -3249,7 +3249,7 @@
       "name": "VOID CASCADE",
       "nodeType": 0,
       "systemIndex": 25,
-      "systemName": "FORNAX",
+      "systemName": "Fornax",
       "uniqueName": "TauNode104"
     },
     {
@@ -3261,7 +3261,7 @@
       "name": "Mayhem",
       "nodeType": 0,
       "systemIndex": 25,
-      "systemName": "FORNAX",
+      "systemName": "Fornax",
       "uniqueName": "TauNode112"
     },
     {
@@ -3270,10 +3270,10 @@
       "maxEnemyLevel": 75,
       "minEnemyLevel": 70,
       "missionIndex": 2,
-      "name": "SURVIVAL",
+      "name": "Survival",
       "nodeType": 0,
       "systemIndex": 25,
-      "systemName": "FORNAX",
+      "systemName": "Fornax",
       "uniqueName": "TauNode124"
     },
     {
@@ -3285,7 +3285,7 @@
       "name": "SPY",
       "nodeType": 0,
       "systemIndex": 25,
-      "systemName": "FORNAX",
+      "systemName": "Fornax",
       "uniqueName": "TauNode122"
     },
     {
@@ -3297,7 +3297,7 @@
       "name": "Racket",
       "nodeType": 0,
       "systemIndex": 25,
-      "systemName": "FORNAX",
+      "systemName": "Fornax",
       "uniqueName": "TauNode120"
     },
     {
